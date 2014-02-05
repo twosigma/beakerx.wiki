@@ -6,6 +6,6 @@ A session is essentially the notebook model loaded plus some meta information.
 | notebookModel | JSON | {} |
 | title | String | MyNotebook |
 | path | String | /User/PayneDiaz/myNotebook.bkr |
-| pathType | String | file/http |
-| fileType | String | bkr/ipynb |
+| pathType | String | file, http |
+| fileType | String | bkr, ipynb |
 | edited | Boolean | true |
