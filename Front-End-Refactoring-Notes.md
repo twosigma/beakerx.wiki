@@ -27,8 +27,8 @@ Differentiate “Evaluate” manager and “Evaluator” manager, and “Evaluat
    * ***Evaluate* Manager** is in bkApp right now and needs to be separate out into a stand alone service. It should be the central control of evaluation status/progress and the queue(s) of tasks to be evaluated.
    * ***Evaluator* Manager** is the manager managing which evaluators have been created and are available right now.
    * ***Evaluate* Plugin Manager** is the manager that keep track of which plugins has been loaded.
-   * Code cells should depends on Evaluate Manager (but not Evaluator Manager) in that code cells send the Evaluate manager jobs (code and output placeholder) to be queues and evaluated.
-   * Evaluate Manager should depend on Evaluator manager in that upon evaluating a job, it asks the Evaluator manager to locate the corresponding evaluator needed by the job.
+   * Code cells should depends on Evaluate Manager (but not Evaluator Manager) in that code cells send the Evaluate manager jobs (code and output placeholder) to be queued and evaluated.
+   * Evaluate Manager should depend on Evaluator manager in that upon evaluating a job, it asks the Evaluator Manager to locate the corresponding evaluator needed by the job.
    * Evaluator Manager depends on Evaluate Plugin Manager to request constructors for creating new evaluators.
    * bkApp when route changes, opening a notebook should reset Evaluate and Evaluator manger (but not Evaluate Plugin manager) so that:
       * It resets Evaluate Manager so that in-progress evaluation(s) (if any) are interrupted, the queue is emptied.
