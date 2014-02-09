@@ -12,4 +12,8 @@ sudo apt-get install oracle-java7-installer
 
 2) sudo apt-get install gradle
 
+cd /usr/lib/jvm
 
+sudo ln -s java-7-oracle default-java
+
+gradle works but is only version 1.0??
