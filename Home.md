@@ -9,7 +9,7 @@ Ubuntu 12.04 installation procedure:
     sudo apt-get install gradle
     cd /usr/lib/jvm
     sudo ln -s java-7-oracle default-java
-    sudo apt-get install git
+    sudo apt-get install git nginx
     git clone https://github.com/twosigma/beaker-notebook.git
     sudo apt-get install -y python-software-properties python g++ make
     sudo add-apt-repository ppa:chris-lea/node.js
