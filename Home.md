@@ -16,7 +16,7 @@ cd /usr/lib/jvm
 
 sudo ln -s java-7-oracle default-java
 
-3) sudo apt-get install git
+3) sudo apt-get install git npm
 
 git clone https://github.com/twosigma/beaker-notebook.git
 
