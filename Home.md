@@ -19,3 +19,7 @@ Ubuntu 12.04 installation procedure:
     npm config set registry http://registry.npmjs.org/ # this might not be necessary
     gradle plugin:r:installApp
     gradle run
+    # for ipython:
+    sudo apt-get install ipython-notebook
+    sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
+ 
