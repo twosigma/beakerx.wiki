@@ -16,4 +16,9 @@ cd /usr/lib/jvm
 
 sudo ln -s java-7-oracle default-java
 
+3) sudo apt-get install git
+
+git clone https://github.com/twosigma/beaker-notebook.git
+
+
 gradle works but is only version 1.0??
