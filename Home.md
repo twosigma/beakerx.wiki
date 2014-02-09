@@ -16,18 +16,18 @@ cd /usr/lib/jvm
 
 sudo ln -s java-7-oracle default-java
 
-3) sudo apt-get install git node
+3) sudo apt-get install git
 
 git clone https://github.com/twosigma/beaker-notebook.git
+
+6)
+    sudo apt-get install -y python-software-properties python g++ make
+    sudo add-apt-repository ppa:chris-lea/node.js
+    sudo apt-get update
+    sudo apt-get install nodejs
 
 5) npm config set registry http://registry.npmjs.org/
 
 4) gradle plugin:r:installApp # works
 
 gradle run # fails with below
-
-    npm http 304 http://registry.npmjs.org/bower/1.2.8
-    npm ERR! Unsupported
-    npm ERR! Not compatible with your version of node/npm: bower@1.2.8
-    npm ERR! Required: {"node":">=0.8.0"}
-    npm ERR! Actual:   {"npm":"1.1.4","node":"0.6.12"}
