@@ -9,7 +9,10 @@ Ubuntu 12.04 installation procedure:
     sudo apt-get install gradle
     cd /usr/lib/jvm
     sudo ln -s java-7-oracle default-java
-    sudo apt-get install git nginx
+    sudo apt-get install git
+    sudo add-apt-repository ppa:nginx/stable
+    sudo apt-get update
+    sudo apt-get install nginx
     git clone -b ubuntu https://github.com/twosigma/beaker-notebook.git
     cd /var/log/nginx ; sudo chmod 777 .
     sudo apt-get install -y python-software-properties python g++ make
