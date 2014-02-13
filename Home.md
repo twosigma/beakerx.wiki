@@ -14,7 +14,7 @@ Ubuntu 12.04 installation procedure:
     sudo apt-get update
     sudo apt-get install nginx
     git clone -b ubuntu https://github.com/twosigma/beaker-notebook.git
-    cd /var/log/nginx ; sudo chmod 777 .
+    cd /var/log/nginx ; sudo chmod 777 . # this is a hack/security hole XXX
     sudo apt-get install -y python-software-properties python g++ make
     sudo add-apt-repository ppa:chris-lea/node.js
     sudo apt-get update
