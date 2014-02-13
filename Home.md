@@ -27,7 +27,7 @@ Ubuntu 12.04 installation procedure:
     sudo apt-get install r-base r-base-dev
     # for ipython:
     sudo apt-get install python-pip
-    sudo pip install ipython
+    sudo pip install ipython jinja2 tornado
     sudo apt-get install python-dev
     sudo pip install pyzmq --install-option="--zmq=bundled"
     #? sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
