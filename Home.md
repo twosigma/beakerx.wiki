@@ -33,6 +33,7 @@ Ubuntu 12.04 installation procedure:
     #? sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
  
 but ipython fails with this error:
+
     2014-02-13 18:09:48.740 [NotebookApp] WARNING | Cross Origin WebSocket Attempt.
     2014-02-13 18:09:48.741 [tornado.application] ERROR | Uncaught exception in /kernels/33ac130d-2cce-494f-8669-523bad36533d/shell
     Traceback (most recent call last):
