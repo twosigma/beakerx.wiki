@@ -10,7 +10,7 @@ Ubuntu 12.04 installation procedure:
     cd /usr/lib/jvm
     sudo ln -s java-7-oracle default-java
     sudo apt-get install git nginx
-    git clone https://github.com/twosigma/beaker-notebook.git
+    git clone -b ubuntu https://github.com/twosigma/beaker-notebook.git
     cd /var/log/nginx ; sudo chmod 777 .
     sudo apt-get install -y python-software-properties python g++ make
     sudo add-apt-repository ppa:chris-lea/node.js
