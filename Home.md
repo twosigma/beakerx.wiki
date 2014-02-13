@@ -28,6 +28,7 @@ Ubuntu 12.04 installation procedure:
     # for ipython:
     sudo apt-get install python-pip
     sudo pip install ipython
+    sudo apt-get install python-dev
     sudo pip install pyzmq --install-option="--zmq=bundled"
     #? sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
  
