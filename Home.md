@@ -32,3 +32,11 @@ Ubuntu 12.04 installation procedure:
     sudo pip install pyzmq --install-option="--zmq=bundled"
     #? sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
  
+but ipython fails with this error:
+IPython-stderr>2014-02-13 18:09:48.740 [NotebookApp] WARNING | Cross Origin WebSocket Attempt.
+IPython-stderr>2014-02-13 18:09:48.741 [tornado.application] ERROR | Uncaught exception in /kernels/33ac130d-2cce-494f-8669-523bad36533d/shell
+IPython-stderr>Traceback (most recent call last):
+IPython-stderr>  File "/usr/local/lib/python2.7/dist-packages/tornado/websocket.py", line 322, in wrapper
+IPython-stderr>    return callback(*args, **kwargs)
+IPython-stderr>  File "/usr/local/lib/python2.7/dist-packages/IPython/html/base/zmqhandlers.py", line 114, in open
+IPython-stderr>    raise web.HTTPError(404)
