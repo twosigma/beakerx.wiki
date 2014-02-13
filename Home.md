@@ -26,11 +26,7 @@ Ubuntu 12.04 installation procedure:
     sudo apt-get update
     sudo apt-get install r-base r-base-dev
     # for ipython:
-    sudo apt-get install ipython-notebook
-    sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
+    sudo apt-get install python-pip
+    sudo pip install ipython
+    #? sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
  
-produces this console JS error on python plugin start:
-
-    InvalidStateError: Failed to execute 'send' on 'WebSocket': already in CONNECTING state. kernel.js?_=1391975921778:321
-    Kernel.execute kernel.js?_=1391975921778:321
-    (anonymous function) ipython.js?_=1391975920051:57
