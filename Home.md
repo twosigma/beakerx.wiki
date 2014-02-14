@@ -19,8 +19,6 @@ Ubuntu 12.04 installation procedure:
     sudo add-apt-repository ppa:chris-lea/node.js
     sudo apt-get update
     sudo apt-get install nodejs
-    gradle plugin:r:installApp
-    gradle run
     # for R
     sudo add-apt-repository ppa:marutter/rrutter
     sudo apt-get update
@@ -32,7 +30,9 @@ Ubuntu 12.04 installation procedure:
     sudo pip install pyzmq --install-option="--zmq=bundled"
     edit /usr/local/lib/python2.7/dist-packages/IPython/html/base/zmqhandlers.py, comment out the 3-line conditional at line 112 in the open method.
     sudo apt-get install python-matplotlib python-scipy python-pandas
- 
+    gradle plugin:r:installApp
+    gradle run
+
 without modifying zmqhandlers.py, ipython fails with this error:
 
     2014-02-13 18:09:48.740 [NotebookApp] WARNING | Cross Origin WebSocket Attempt.
