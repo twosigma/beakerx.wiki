@@ -30,9 +30,10 @@ Ubuntu 12.04 installation procedure:
     sudo pip install ipython jinja2 tornado
     sudo apt-get install python-dev
     sudo pip install pyzmq --install-option="--zmq=bundled"
+    edit /usr/local/lib/python2.7/dist-packages/IPython/html/base/zmqhandlers.py, comment out the 3-line conditional at line 112 in the open method.
     #? sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
  
-but ipython fails with this error:
+without modifying zmqhandlers.py, ipython fails with this error:
 
     2014-02-13 18:09:48.740 [NotebookApp] WARNING | Cross Origin WebSocket Attempt.
     2014-02-13 18:09:48.741 [tornado.application] ERROR | Uncaught exception in /kernels/33ac130d-2cce-494f-8669-523bad36533d/shell
@@ -41,3 +42,5 @@ but ipython fails with this error:
         return callback(*args, **kwargs)
       File "/usr/local/lib/python2.7/dist-packages/IPython/html/base/zmqhandlers.py", line 114, in open
         raise web.HTTPError(404)
+
+because the origin is reported as "beaker:8801" but tornado thinks the host is just "beaker", this mismatch throws the CORS error.  we need a better fix than removing the check from the zmq source.
