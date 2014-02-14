@@ -31,7 +31,7 @@ Ubuntu 12.04 installation procedure:
     sudo apt-get install python-dev
     sudo pip install pyzmq --install-option="--zmq=bundled"
     edit /usr/local/lib/python2.7/dist-packages/IPython/html/base/zmqhandlers.py, comment out the 3-line conditional at line 112 in the open method.
-    #? sudo apt-get install python-matplotlib python-scipy python-pandas python-sympy python-nose
+    sudo apt-get install python-matplotlib python-scipy python-pandas
  
 without modifying zmqhandlers.py, ipython fails with this error:
 
