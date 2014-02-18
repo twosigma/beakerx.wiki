@@ -127,7 +127,7 @@ Go back to Beaker, where the notebook left opened, open the console (in Chrome, 
 bkHelper.loadJS("http://anglee.org/temp/bkoSimpleExample.js"); // or replace with the URL you stored the OutputDisplay code.
 ```
 
-now our "SimpleExample" OutputDisplay is loaded", there is still one more thing need to be done. That is, we need to tell Beaker to use it or make it available when the type of result in output model is of type "TableDisplay". Remember before we changed the mapping, currently "TableDisplay" is mapped to `["Table", "Text"]`, we want to make it so that the mapping becomes `["SimpleExample", "Table", "Text"]`.
+now our "SimpleExample" OutputDisplay is loaded, there is still one more thing need to be done. That is, we need to tell Beaker to use it or make it available when the type of result in output model is of type "TableDisplay". Remember before we changed the mapping, "TableDisplay" is mapped to `["Table", "Text"]`, we want to make it so that the mapping becomes `["SimpleExample", "Table", "Text"]` after.
 
 This can be done by running the following in the browser console:
 ```
