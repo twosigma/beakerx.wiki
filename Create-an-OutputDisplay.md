@@ -38,6 +38,8 @@ Behind each code cell, there is a code cell model, which is a JavaScript object.
 ```
 When user adds a code cell to the notebook, a cell model with empty input and output model will be created and added to the notebook model. When user enter code in the UI, the code is stored in the code cell `input.body`. And when a code cell is evaluated, the evaluation result returned from the evaluator will be recored to `output.result`, In the example above, the "output" model has a property "result", which has a "type".
 
+_Note, You can debug the notebook model by going to menu bar, Notebook > Plugin Manager, a dialog should popup, in the popped up dialog, click the 'Menus' tab, and make sure the text box content is ./plugin/menu/debug.js, click the button Add Plugin From URL. Click the "Close" button to exit the dialog. Now the "Debug" menu will show up in the menu bar. Click the menu item "Debug" to enter debug model._
+
 Upon the result is received and attached to the code cell output model, This is where **OutputDisplays** come in. Beaker will look at the type of the result and use a map, from output type to a list OutputDisplay names, to determine how to render and present the output to the user. The reason that it is a 'list' of names instead of a single name is because that there could be a couple output displays that are all applicable to a single return type. For example, looking at [bkOutputDisplay.js#L173](https://github.com/twosigma/beaker-notebook/blob/master/core/src/main/web/js/module/bkOutputDisplay.js#L173):
 ```
 "TableDisplay": ["Table", "Text"]
