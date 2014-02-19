@@ -97,7 +97,7 @@ That is, the cell evaluation returns a result of type "TableDisplay" and Beaker 
 
 Keep this notebook opened.
 
-Now, let's override this behavior with a custom OutputDisplay. The goal here is, we want evaluation result of type "TableDisplay" to be display differently.
+Now, let's override this behavior with a custom OutputDisplay. The goal here is, we want evaluation result of type "TableDisplay" to be displayed differently.
 
 create a new file with this content:
 ```
