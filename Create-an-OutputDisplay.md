@@ -44,7 +44,7 @@ Upon the result is received and attached to the code cell output model, This is 
 ```
 "TableDisplay": ["Table", "Text"]
 ```
-you will find that the output result type - "TableDisplay" is mapped to 2 available OutputDisplays: "Table" and "Text". And since "Table" is the first in the list, it will be used as the _default_ OutputDisplay. User can use the cell menu to switch between available output cells through UI.
+you will find that the output result type - "TableDisplay" is mapped to 2 available OutputDisplays: "Table" and "Text". And since "Table" is the first in the list, it will be used as the _default_ OutputDisplay. User can use the cell menu to switch between available output displays through UI.
 
 ![](http://anglee.org/temp/Screen%20Shot%202014-02-18%20at%205.59.05%20PM.png)
 
