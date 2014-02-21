@@ -30,15 +30,3 @@ Ubuntu 12.04 installation procedure:
     gradle plugin:r:installApp
     gradle plugin:groovy:installApp
     gradle run
-
-without modifying zmqhandlers.py, ipython fails with this error:
-
-    2014-02-13 18:09:48.740 [NotebookApp] WARNING | Cross Origin WebSocket Attempt.
-    2014-02-13 18:09:48.741 [tornado.application] ERROR | Uncaught exception in /kernels/33ac130d-2cce-494f-8669-523bad36533d/shell
-    Traceback (most recent call last):
-      File "/usr/local/lib/python2.7/dist-packages/tornado/websocket.py", line 322, in wrapper
-        return callback(*args, **kwargs)
-      File "/usr/local/lib/python2.7/dist-packages/IPython/html/base/zmqhandlers.py", line 114, in open
-        raise web.HTTPError(404)
-
-because the origin is reported as "beaker:8801" but tornado thinks the host is just "beaker", this mismatch throws the CORS error.  we need a better fix than removing the check from the zmq source.
