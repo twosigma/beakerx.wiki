@@ -5,14 +5,14 @@ Ubuntu 12.04 installation procedure:
     sudo apt-get install python-software-properties
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
-    sudo apt-get install oracle-java7-installer
-    sudo apt-get install gradle
+    sudo apt-get install oracle-java7-installer # javac -v = 1.7.0_51
+    sudo apt-get install gradle # gradle -v = 1.0-milestone-3
     cd /usr/lib/jvm
     sudo ln -s java-7-oracle default-java
     sudo apt-get install git
     sudo add-apt-repository ppa:nginx/stable
     sudo apt-get update
-    sudo apt-get install nginx
+    sudo apt-get install nginx # nginx -v = 1.4.5
     git clone -b ubuntu https://github.com/twosigma/beaker-notebook.git
     cd /var/log/nginx ; sudo chmod 777 . # this is a hack/security hole XXX
     sudo apt-get install -y python-software-properties python g++ make
