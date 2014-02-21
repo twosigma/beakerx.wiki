@@ -18,15 +18,14 @@ Ubuntu 12.04 installation procedure:
     sudo apt-get install -y python-software-properties python g++ make
     sudo add-apt-repository ppa:chris-lea/node.js
     sudo apt-get update
-    sudo apt-get install nodejs
+    sudo apt-get install nodejs # nodejs -v = 0.10.26
     # for R
     sudo add-apt-repository ppa:marutter/rrutter
     sudo apt-get update
-    sudo apt-get install r-base r-base-dev
+    sudo apt-get install r-base r-base-dev # R -v = 3.0.2
     # for ipython:
-    sudo apt-get install python-pip
-    sudo pip install ipython jinja2 tornado
-    sudo apt-get install python-dev
+    sudo apt-get install python-pip python-dev
+    sudo pip install ipython jinja2 tornado # ipython -v = 1.2.0
     sudo pip install pyzmq --install-option="--zmq=bundled"
     edit /usr/local/lib/python2.7/dist-packages/IPython/html/base/zmqhandlers.py, comment out the 3-line conditional at line 112 in the open method.
     sudo apt-get install python-matplotlib python-scipy python-pandas
