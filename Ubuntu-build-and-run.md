@@ -47,7 +47,7 @@ This has been tested on Ubuntu 12.04 and 13.10.
     # then run julia in a terminal and say:
     Pkg.add("IJulia")
 
-    #build and run
+    # build and run
     gradle plugin:r:installApp
     gradle plugin:groovy:installApp
     gradle run
