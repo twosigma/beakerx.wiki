@@ -39,6 +39,14 @@ This has been tested on Ubuntu 12.04 and 13.10.
     sudo pip install pyzmq --install-option="--zmq=bundled"
     sudo apt-get install python-matplotlib python-scipy python-pandas
 
+    # for julia:
+    sudo add-apt-repository ppa:staticfloat/juliareleases
+    sudo add-apt-repository ppa:staticfloat/julia-deps
+    sudo apt-get update
+    sudo apt-get install julia
+    # then run julia in a terminal and say:
+    Pkg.add("IJulia")
+
     #build and run
     gradle plugin:r:installApp
     gradle plugin:groovy:installApp
