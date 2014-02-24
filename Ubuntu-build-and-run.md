@@ -32,6 +32,9 @@ This has been tested on Ubuntu 12.04 and 13.10.
     sudo add-apt-repository ppa:marutter/rrutter
     sudo apt-get update
     sudo apt-get install r-base r-base-dev # R -v = 3.0.2
+    # run R in a terminal and say
+    install.packages('Rserve',,'http://www.rforge.net/')
+    install.packages("ggplot2")
 
     # for ipython:
     sudo apt-get install python-pip python-dev
