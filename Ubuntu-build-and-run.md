@@ -47,8 +47,9 @@ This has been tested on Ubuntu 12.04 and 13.10.
     sudo add-apt-repository ppa:staticfloat/julia-deps
     sudo apt-get update
     sudo apt-get install julia
-    # then run julia in a terminal and say:
+    # then run julia in a terminal (not emacs) and say:
     Pkg.add("IJulia")
+    Pkg.add("Gadfly")
 
     # build and run
     gradle plugin:r:installApp
