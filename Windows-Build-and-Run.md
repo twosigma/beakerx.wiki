@@ -3,3 +3,5 @@
 2) install JDK7 (windows 64bit): http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
 3) install gradle: http://services.gradle.org/distributions/gradle-1.11-bin.zip (unzip add bin to PATH, should install into c:\Program Files\Java\jdk1.7.0_51\bin)
+
+4) install IPython: http://ipython.org/install.html (use 64-bit anaconda with all defaults).  note, however to connect to ipython you need to change the URL from 127.0.0.1:8888 to localhost:8888.
