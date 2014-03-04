@@ -1,0 +1,1 @@
+1) install git: http://git-scm.com/download/win  (all defaults but i put in PATH for CMD)
