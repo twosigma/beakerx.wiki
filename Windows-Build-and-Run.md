@@ -7,3 +7,5 @@
 4) install IPython: http://ipython.org/install.html (use 64-bit anaconda with all defaults).  note, however to connect to ipython you need to change the URL from 127.0.0.1:8888 to localhost:8888, the autolauncher isn't working (this might be a result of the VM).
 
 5) install R: http://cran.r-project.org/bin/windows/base/ (add C:\Program Files\R\R-3.0.2\bin to PATH)
+
+6) install node: http://nodejs.org/download/ (use the 64 bit msi installer).
