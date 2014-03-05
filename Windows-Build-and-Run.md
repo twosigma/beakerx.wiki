@@ -10,6 +10,8 @@
 
 6) install node: http://nodejs.org/download/ (use the 64 bit msi installer, it modifies PATH itself).
 
-7) git clone -b windows https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
+7) install nginx: http://nginx.org/en/download.html (Mainline nginx/windows), add to PATH)
 
-8) npm install -g bower
+8) git clone -b windows https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
+
+9) npm install -g bower
