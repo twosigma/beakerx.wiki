@@ -9,3 +9,6 @@
 5) install R: http://cran.r-project.org/bin/windows/base/ (add C:\Program Files\R\R-3.0.2\bin to PATH)
 
 6) install node: http://nodejs.org/download/ (use the 64 bit msi installer, it modifies PATH itself).
+
+7) git clone -b windows https://github.com/twosigma/beaker-notebook.git
+
