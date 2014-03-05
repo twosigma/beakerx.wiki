@@ -4,6 +4,6 @@
 
 3) install gradle: http://services.gradle.org/distributions/gradle-1.11-bin.zip (unzip add bin to PATH, should install into c:\Program Files\Java\jdk1.7.0_51\bin)
 
-4) install IPython: http://ipython.org/install.html (use 64-bit anaconda with all defaults).  note, however to connect to ipython you need to change the URL from 127.0.0.1:8888 to localhost:8888.
+4) install IPython: http://ipython.org/install.html (use 64-bit anaconda with all defaults).  note, however to connect to ipython you need to change the URL from 127.0.0.1:8888 to localhost:8888, the autolauncher isn't working (this might be a result of the VM).
 
 5) install R: http://cran.r-project.org/bin/windows/base/
