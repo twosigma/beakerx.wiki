@@ -3,6 +3,7 @@ build and run process
 
 * [Ubuntu](https://github.com/twosigma/beaker-notebook/wiki/Ubuntu-build-and-run)
 * [Mac](https://github.com/twosigma/beaker-notebook/wiki/Mac-build-and-run)
+* [Windows](https://github.com/twosigma/beaker-notebook/wiki/Windows-Build-and-Run)
 
 # Dev docs:
 * [Developer Guide](https://github.com/twosigma/beaker-notebook/wiki/Developer-Guide)	
