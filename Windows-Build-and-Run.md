@@ -12,3 +12,4 @@
 
 7) git clone -b windows https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
 
+8) npm install -g bower
