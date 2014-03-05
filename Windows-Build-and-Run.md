@@ -10,5 +10,5 @@
 
 6) install node: http://nodejs.org/download/ (use the 64 bit msi installer, it modifies PATH itself).
 
-7) git clone -b windows https://github.com/twosigma/beaker-notebook.git
+7) git clone -b windows https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
 
