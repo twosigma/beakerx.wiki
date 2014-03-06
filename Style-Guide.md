@@ -1,4 +1,3 @@
-# Style Guide
 Beaker uses the [Google's style guide](https://code.google.com/p/google-styleguide/), with columns(width) limit 100
 * [JavaScript](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 * [HTML/CSS](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
