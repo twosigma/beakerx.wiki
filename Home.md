@@ -6,7 +6,7 @@ build and run process
 * [Windows](https://github.com/twosigma/beaker-notebook/wiki/Windows-8-Build-and-Run)
 
 # Dev docs:
-* [Developer Guide](https://github.com/twosigma/beaker-notebook/wiki/Developer-Guide)	
+* [Style Guide](https://github.com/twosigma/beaker-notebook/wiki/Style-Guide)	
 * [Create an OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Create-an-OutputDisplay)
 * [Front End Refactoring Notes](Front End Refactoring Notes)
 
