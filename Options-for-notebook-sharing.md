@@ -6,12 +6,19 @@ This is what IPython does: http://nbviewer.ipython.org/
 
 We would want an option within Beaker to save the notebook file in the cloud and generate the notebook viewer link.
 
-Pros
+**Services we could integrate with**
+
+* GitHub Gist
+* Dropbox
+* Pastebin
+* Google Drive
+
+**Pros**
 
 * Can be used with .bkr stored anywhere on web
 * The same .bkr file can be used with the viewer and opened in Beaker
 
-Cons
+**Cons**
 
 * Can't be used with notebooks in non-public locations
 
@@ -19,25 +26,19 @@ Cons
 
 We would want options to either download the file or save it to the cloud.
 
-Pros
-
-* Completely self contained - could be used on secure sites / intranets
-
-Cons
-
-* Bigger files
-* No separation between model and view
-
-#Services to integrate with
-
-###Services that can render HTML
+**Services we could integrate with**
 
 * Dropbox
 * JsBin?
 
-###Services that could host the .bkr file
+**Pros**
 
-* GitHub Gist
-* Dropbox
-* Pastebin
-* Google Drive
+* Completely self contained - could be used on secure sites / intranets
+
+**Cons**
+
+* Bigger files
+* No separation between model and view
+
+
+
