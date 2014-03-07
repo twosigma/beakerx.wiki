@@ -11,10 +11,13 @@ build and run process
 * [Front End Refactoring Notes](Front End Refactoring Notes)
 
 # Tech specs
-* [Section Header](https://github.com/twosigma/beaker-notebook/wiki/Section-header-spec)
 * [Initialization Plugin](https://github.com/twosigma/beaker-notebook/wiki/Initialization-plugin-spec)
 * [Menu Plugin](https://github.com/twosigma/beaker-notebook/wiki/Menu-plugin-spec)
 * [Eval Plugin](https://github.com/twosigma/beaker-notebook/wiki/Eval-plugin-spec)
 * [OutputDisplay] (https://github.com/twosigma/beaker-notebook/wiki/OutputDisplay-spec)
 * [Session Model](https://github.com/twosigma/beaker-notebook/wiki/Session-model-spec)
 * [REST API](https://github.com/twosigma/beaker-notebook/wiki/REST-API)
+
+# Functional specs
+* [Options for notebook sharing](https://github.com/twosigma/beaker-notebook/wiki/Options-for-notebook-sharing)
+* [Section Header](https://github.com/twosigma/beaker-notebook/wiki/Section-header-spec)
