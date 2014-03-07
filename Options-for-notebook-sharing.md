@@ -26,7 +26,7 @@ We would want an option within Beaker to save the notebook file in the cloud and
 * Service must allow CORS (if integrating in browser).
 
 There are two ways to implement this option:
-* integrating the notebook and the viewer in the service
+* integrating the notebook and the viewer in the service (this is what nbviewer.ipython.org does)
 * integrating in the browser
 
 ###Option 2: Export a self-contained HTML file that contains the notebook and everything needed to view it
