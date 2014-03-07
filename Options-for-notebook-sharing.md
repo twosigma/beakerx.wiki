@@ -21,7 +21,7 @@ We would want an option within Beaker to save the notebook file in the cloud and
 
 * Can't be used with notebooks in non-public locations
 * Users have to trust that we'll keep the viewer page up (though the source for that page will be open)
-* Need to scrape the .bkr file out of the service hence it's vulnerable to changes in their formatting.
+* Need to scrape the .bkr file out of the service hence it's vulnerable to changes in their formatting (except github actually provides raw access to the gist, you just need an extra roundtrip to get the URL).
 * Need to confirm that this doesn't violate the ToS for the service.  In theory, they could block us.
 * Service must allow CORS (if integrating in browser).
 
