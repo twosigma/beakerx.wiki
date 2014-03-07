@@ -23,6 +23,11 @@ We would want an option within Beaker to save the notebook file in the cloud and
 * Users have to trust that we'll keep the viewer page up (though the source for that page will be open)
 * Need to scrape the .bkr file out of the service hence it's vulnerable to changes in their formatting.
 * Need to confirm that this doesn't violate the ToS for the service.  In theory, they could block us.
+* Service must allow CORS (if integrating in browser).
+
+There are two ways to implement this option:
+* integrating the notebook and the viewer in the service
+* integrating in the browser
 
 ###Option 2: Export a self-contained HTML file that contains the notebook and everything needed to view it
 
