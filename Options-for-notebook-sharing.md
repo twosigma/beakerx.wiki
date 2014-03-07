@@ -1,6 +1,6 @@
 ###Option 1: Host a 'notebook viewer' (static html/js) that accepts a notebook as a query parameter
 
-This is what IPython does: http://nbviewer.ipython.org/
+This is what IPython does: http://nbviewer.ipython.org/ (http://nbviewer.ipython.org/gist/minrk/4982809 documents how to access it, though the 2nd method that creates the GUI didn't work for me at all).
 
 We would want an option within Beaker to save the notebook file in the cloud and generate the notebook viewer link.
 
@@ -16,9 +16,6 @@ We would want an option within Beaker to save the notebook file in the cloud and
 
 * Can be used with .bkr stored anywhere on web
 * The same .bkr file can be used with the viewer and opened in Beaker
-
-http://nbviewer.ipython.org/gist/minrk/4982809
-is the documentation for how ipython does this.  the 2nd method didn't work for me even though i tried really hard.  the 1st method works fine -- jist posts anonymously to github.
 
 **Cons**
 
@@ -50,5 +47,7 @@ We would want options to either download the file or save it to the cloud.
 * Bigger files
 * No separation between model and view
 
+###Conclusion?
 
+Use jist or work like it does.
 
