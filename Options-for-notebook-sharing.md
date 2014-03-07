@@ -1,5 +1,3 @@
-#Options
-
 ###Option 1: Host a 'notebook viewer' (static html/js) that accepts a notebook as a query parameter
 
 This is what IPython does: http://nbviewer.ipython.org/
