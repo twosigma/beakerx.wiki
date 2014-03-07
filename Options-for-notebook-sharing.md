@@ -10,6 +10,7 @@ We would want an option within Beaker to save the notebook file in the cloud and
 * Dropbox
 * Pastebin
 * Google Drive
+* Blogger
 
 **Pros**
 
