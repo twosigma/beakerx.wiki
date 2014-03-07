@@ -17,6 +17,9 @@ We would want an option within Beaker to save the notebook file in the cloud and
 * Can be used with .bkr stored anywhere on web
 * The same .bkr file can be used with the viewer and opened in Beaker
 
+http://nbviewer.ipython.org/gist/minrk/4982809
+is the documentation for how ipython does this.  the 2nd method didn't work for me even though i tried really hard.  the 1st method works fine -- jist posts anonymously to github.
+
 **Cons**
 
 * Can't be used with notebooks in non-public locations
