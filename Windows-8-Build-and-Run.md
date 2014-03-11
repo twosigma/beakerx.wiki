@@ -8,6 +8,8 @@
 
 5) install R: http://cran.r-project.org/bin/windows/base/ (add C:\Program Files\R\R-3.0.2\bin to PATH)
 
+    install.packages("ggplot2")
+
 6) install node: http://nodejs.org/download/ (use the 64 bit msi installer, it modifies PATH itself).
 
 7) install nginx: http://nginx.org/en/download.html (Mainline nginx/windows), add to PATH)
