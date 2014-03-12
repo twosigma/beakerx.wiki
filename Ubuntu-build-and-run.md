@@ -54,6 +54,7 @@ This has been tested on Ubuntu 12.04 and 13.10.
     # build and run
     gradle plugin:r:installApp
     gradle plugin:groovy:installApp
+    gradle plugin:node:build
     gradle run
 
 If you get an error like this:
