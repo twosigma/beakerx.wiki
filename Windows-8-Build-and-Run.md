@@ -18,3 +18,14 @@
 8) git clone -b windows https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
 
 9) npm install -g bower
+
+10) build beaker
+
+    gradle :plugin:r:installApp
+    gradle :plugin:groovy:installApp
+    gradle :plugin:node:build
+    gradle installApp
+
+11) run
+
+    beaker.command.bat
