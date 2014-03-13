@@ -31,3 +31,6 @@ This has been tested only on Windows 8 so far:
 11) run
 
     beaker.command.bat
+
+To build a distribution you'll need the command-line version of 7za: http://www.7-zip.org/download.html
+put the exe in your PATH.
