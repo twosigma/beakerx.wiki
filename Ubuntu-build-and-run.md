@@ -52,7 +52,8 @@ This has been tested on Ubuntu 12.04 and 13.10.
     Pkg.add("Gadfly")
 
     # for Ruby:
-    sudo apt-get install ruby1.9.1 rubygems
+    sudo apt-get install ruby1.9.1 ruby1.9.1-dev
+    # make sure you do not have ruby 1.8, remove it if you do
     sudo gem install iruby
     sudo add-apt-repository ppa:chris-lea/zeromq
     sudo apt-get update
