@@ -54,6 +54,9 @@ This has been tested on Ubuntu 12.04 and 13.10.
     # for Ruby:
     sudo apt-get install ruby1.9.1 rubygems
     sudo gem install iruby
+    sudo add-apt-repository ppa:chris-lea/zeromq
+    sudo apt-get update
+    sudo apt-get install libzmq3-dbg libzmq3-dev libzmq3
 
     # build and run
     gradle plugin:r:installApp
