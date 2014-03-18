@@ -51,6 +51,10 @@ This has been tested on Ubuntu 12.04 and 13.10.
     Pkg.add("IJulia")
     Pkg.add("Gadfly")
 
+    # for Ruby:
+    sudo apt-get install ruby1.9.1 rubygems
+    sudo gem install iruby
+
     # build and run
     gradle plugin:r:installApp
     gradle plugin:groovy:installApp
