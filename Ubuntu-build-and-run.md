@@ -39,7 +39,7 @@ This has been tested on Ubuntu 12.04 and 13.10.
     # for ipython:
     sudo apt-get install python-pip python-dev
     sudo pip install ipython jinja2 tornado # ipython -v = 1.2.0
-    sudo pip install pyzmq --install-option="--zmq=bundled"
+    sudo pip install pyzmq --install-option="--zmq=bundled" # see below for possibly better way to get zmq
     sudo apt-get install python-matplotlib python-scipy python-pandas
 
     # for julia:
