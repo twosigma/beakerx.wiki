@@ -51,3 +51,9 @@ Install [R](http://cran.r-project.org/bin/macosx/) and [XQuartz](http://xquartz.
     install.packages("ggplot2")
 
 (answer "yes" if it asks about installing a personal version or creating a directory.)
+
+### Ruby
+
+    sudo gem install iruby
+
+and use anaconda to install zmq.
