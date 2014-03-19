@@ -54,6 +54,10 @@ Install [R](http://cran.r-project.org/bin/macosx/) and [XQuartz](http://xquartz.
 
 ### Ruby
 
+Assuming you already have Ruby and IPython installed, use this to install IRuby:
+
     sudo gem install iruby
 
-and use anaconda to install zmq.
+You may need to install/upgrade zeromq with something like:
+
+    conda install pyzmq
