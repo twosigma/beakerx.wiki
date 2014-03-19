@@ -61,3 +61,4 @@ Assuming you already have Ruby and IPython installed, use this to install IRuby:
 You may need to install/upgrade zeromq with something like:
 
     conda install pyzmq
+    brew install zeromq
