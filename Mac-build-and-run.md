@@ -24,11 +24,8 @@ Install JDK 7 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
 
 ##Build and run Beaker
 
-    cd beaker-notebook
-    gradle :plugin:r:installApp
-    gradle :plugin:groovy:installApp
-    gradle :plugin:node:build
-    gradle :core:run
+    cd beaker-notebook/core/config/builds/dev/
+    gradle run
 
 Your default browser will automatically launch and connect to Beaker.
 
