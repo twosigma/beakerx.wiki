@@ -18,6 +18,10 @@ Install JDK 7 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
 
     brew install gradle npm nginx
 
+###Jist
+
+    gem install jist
+
 ##Clone this repo
 
     git clone https://github.com/twosigma/beaker-notebook.git
