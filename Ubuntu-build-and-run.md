@@ -8,7 +8,9 @@ This has been tested on Ubuntu 12.04 and 13.10.
     sudo apt-get update
     sudo apt-get install oracle-java7-installer # javac -v = 1.7.0_51
     
-    sudo apt-get install gradle # gradle -v = 1.0-milestone-3 (1.4 on 13.10)
+    sudo add-apt-repository ppa:cwchien/gradle
+    sudo apt-get update
+    sudo apt-get install gradle-1.11
     cd /usr/lib/jvm
     sudo ln -s java-7-oracle default-java
     sudo apt-get install git
