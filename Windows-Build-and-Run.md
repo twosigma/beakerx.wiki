@@ -23,13 +23,12 @@ This has been tested only on Windows 8 so far:
 
 10) build beaker
 
-    gradle :plugin:r:installApp
-    gradle :plugin:groovy:installApp
-    gradle :plugin:node:build
-    gradle installApp
+    cd beaker-notebook/core/config/builds/dev/
+    gradle build
 
 11) run
 
+    cd core
     beaker.command.bat
 
 To build a distribution you'll need the command-line version of 7za: http://www.7-zip.org/download.html
