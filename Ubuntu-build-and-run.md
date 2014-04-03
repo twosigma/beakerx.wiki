@@ -20,8 +20,8 @@ This has been tested on Ubuntu 12.04 and 13.10.
     sudo apt-get update
     sudo apt-get install nginx # nginx -v = 1.4.5
 
-    #clone our Ubuntu branch
-    git clone -b ubuntu https://github.com/twosigma/beaker-notebook.git
+    #clone from github
+    git clone https://github.com/twosigma/beaker-notebook.git
 
     sudo apt-get install -y python-software-properties python g++ make
 
@@ -62,9 +62,7 @@ This has been tested on Ubuntu 12.04 and 13.10.
     sudo apt-get install libzmq3-dbg libzmq3-dev libzmq3
 
     # build and run
-    gradle plugin:r:installApp
-    gradle plugin:groovy:installApp
-    gradle plugin:node:build
+    cd beaker-notebook/core/config/builds/dev/
     gradle run
 
 If you get an error like this:
