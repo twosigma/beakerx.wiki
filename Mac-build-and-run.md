@@ -16,7 +16,8 @@ Install JDK 7 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
 
 ###Gradle, NPM, and Nginx
 
-    brew install gradle npm nginx
+    brew install gradle npm
+    brew install nginx --with-debug
 
 ##Clone this repo
 
