@@ -6,7 +6,7 @@ This has been tested on Ubuntu 12.04 and 13.10.
     #Java 7
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
-    sudo apt-get install oracle-java7-installer # javac -v = 1.7.0_51
+    sudo apt-get install oracle-java7-installer # javac -v = 1.7.XXX
     
     sudo add-apt-repository ppa:cwchien/gradle
     sudo apt-get update
