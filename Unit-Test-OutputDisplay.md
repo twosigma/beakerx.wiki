@@ -27,7 +27,7 @@ You should see 5 tests passed(SUCCESS).
 Open [src/main/web/js/outputDisplay/bkoFoo.js](https://github.com/twosigma/beaker-notebook/blob/example-unit-test-output-displays/core/src/main/web/js/outputDisplay/bkoFoo.js) and 
 [test/unit/main/web/js/outputDisplay/bkoFoo.spec.js](https://github.com/twosigma/beaker-notebook/blob/example-unit-test-output-displays/core/test/unit/main/web/js/outputDisplay/bkoFoo.spec.js) in your editor (or IDE).
 
-Read the code and comments. Try editing to modify the code, notice karma watches the files and will automatically re-run the tests upone file saving.
+Read the code and comments. Try modifying the code, notice karma watches the files and will automatically re-run the tests upon file saving.
 
 ## Test your OutputDisplay
 You will need to include the files needed in [karma.conf.js](https://github.com/twosigma/beaker-notebook/blob/example-unit-test-output-displays/core/config/karma.conf.js#L24). Also, read the 'Note' section below.
