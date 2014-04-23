@@ -4,6 +4,7 @@ To try the example, follow the steps:
 git clone from github, (or `git fetch` if you've already cloned)
 
     git clone https://github.com/twosigma/beaker-notebook
+    cd beaker-notebook
 
 switch to the [example-unit-test-output-displays](https://github.com/twosigma/beaker-notebook/tree/example-unit-test-output-displays) branch
 
