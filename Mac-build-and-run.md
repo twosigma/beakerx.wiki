@@ -10,7 +10,9 @@ Launch XCode to complete installation, accept license, et cetera
 
 Install JDK 7 from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html).  Even if you have Java already you probably need to do this to get version 7.  On Oracle's page the name of the link you want is "jdk-7u55-macosx-x64.dmg".
     
-###[Homebrew](http://brew.sh/)
+###Homebrew
+
+[Homebrew](http://brew.sh/) is a package manager for development tools for Mac.  Open a terminal and run the following command and follow the instructions:
 
     ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
