@@ -17,7 +17,7 @@ This has been tested only on Windows 8 so far:
 
 7) install nginx: http://nginx.org/en/download.html (Mainline nginx/windows), add to PATH)
 
-8) git clone -b windows https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
+8) git clone https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
 
 9) npm install -g bower
 
