@@ -47,10 +47,10 @@ Download [Julia](http://julialang.org/downloads/) and then in a Julia REPL say
 ### R
 Install [R](http://cran.r-project.org/bin/macosx/) and [XQuartz](http://xquartz.macosforge.org/landing/) then run R and say:
 
-    install.packages('Rserve',,'http://www.rforge.net/')
-    install.packages("ggplot2")
+    install.packages('Rserve')
+    install.packages('ggplot2')
 
-(answer "yes" if it asks about installing a personal version or creating a directory.)
+(Each of these commands has some interactive prompts.  Answer "yes" if it asks about installing a personal version or creating a directory.  Pick download location "90" if you don't know otherwise.)
 
 ### Ruby
 
