@@ -50,7 +50,7 @@ Install [R](http://cran.r-project.org/bin/macosx/) and [XQuartz](http://xquartz.
     install.packages('Rserve')
     install.packages('ggplot2')
 
-(Each of these commands has some interactive prompts.  Answer "yes" if it asks about installing a personal version or creating a directory.  Pick download location "90" if you don't know otherwise.)
+(Each of these commands has some interactive prompts.  Pick a server and answer "yes" if it asks about installing a personal version or creating a directory.)
 
 ### Ruby
 
