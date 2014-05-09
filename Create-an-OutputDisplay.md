@@ -52,7 +52,7 @@ you will find that the output result type - "TableDisplay" is mapped to 2 availa
 The output display are written and should be encapsulated in a JavaScript file that would be loaded, registered, and used by Beaker.
 
 Beaker, by default, loads a couple output displays. You can find them in this directory:
-https://github.com/twosigma/beaker-notebook/tree/master/core/src/main/web/js/outputDisplay
+https://github.com/twosigma/beaker-notebook/tree/master/core/src/main/web/outputdisplay
 
 Beaker OutputDisplay is written in the similar format as [AngularJS](http://angularjs.org/) [Directives](http://docs.angularjs.org/guide/directive). Here is an example:
 ```
