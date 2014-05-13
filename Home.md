@@ -8,7 +8,8 @@ build and run process
 # Dev docs:
 * [Style Guide](https://github.com/twosigma/beaker-notebook/wiki/Style-Guide)	
 * [Create an OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Create-an-OutputDisplay)
-* [Front End Refactoring Notes](Front End Refactoring Notes)
+* [Front End Refactoring Notes](https://github.com/twosigma/beaker-notebook/wiki/Front-End-Refactoring-Notes)
+* [Unit Test OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Unit-Test-OutputDisplay)
 
 # Tech specs
 * [Initialization Plugin](https://github.com/twosigma/beaker-notebook/wiki/Initialization-plugin-spec)
