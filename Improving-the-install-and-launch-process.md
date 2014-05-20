@@ -1,4 +1,4 @@
-This is the plan for addressing #221 
+This is a proposed plan for addressing #221 
 
 ## Issues with the current process:
 
