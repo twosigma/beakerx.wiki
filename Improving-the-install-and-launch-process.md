@@ -18,12 +18,12 @@ This is a proposed plan for addressing #221
 
 This addresses issues 1, 3, and 5.
 
-### B. Include a simple GUI with reconnect and close buttons
+### B. Include a simple GUI with reconnect and shut down buttons
 
 Create a UI (presumably using Swing in our Java code) with a single window and two buttons:
 
-* *reconnect* open the Beaker URL in default browser
-* *close* shut down Beaker and all plugins
+* *reconnect*: open the Beaker URL in default browser
+* *shut down*: kill Beaker and all plugins
 
 There should be a CLI flag to not show this GUI in headless environments.
 
