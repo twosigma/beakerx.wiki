@@ -14,7 +14,7 @@ This is a proposed plan for addressing #221
 
 ### A. Build native executables for each platform that bundle dependencies
 
-.app, .exe, and .rpm files that include JRE, Python (only necessary on Windows), and nginx. There are several options for this listed in #221.
+.app, .exe (and possibly .rpm/.deb) files that include JRE, Python (only necessary on Windows), and nginx. There are several options for this listed in #221.
 
 This addresses issues 1, 3, and 5.
 
@@ -42,3 +42,7 @@ This addresses issue 4.
 
 This addresses issue 2.
 
+## Alternate options
+
+* Use Docker for a 'quick install' option on Linux
+* .rpm/.deb bundles may be the lowest priority since Linux users are used to complex installs
