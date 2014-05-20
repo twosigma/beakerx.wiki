@@ -1,3 +1,5 @@
+This is the plan for addressing #221 
+
 ## Issues with the current process:
 
 1. Too many dependencies for core server
@@ -16,7 +18,27 @@
 
 This addresses issues 1, 3, and 5.
 
-### B. Include a simple UI with reconnect and close buttons
+### B. Include a simple GUI with reconnect and close buttons
 
-Create a UI (presumably using Swing in our Java code) with a single window and 
+Create a UI (presumably using Swing in our Java code) with a single window and two buttons:
+
+* *reconnect* open the Beaker URL in default browser
+* *close* shut down Beaker and all plugins
+
+There should be a CLI flag to not show this GUI in headless environments.
+
+This addresses issues 6 and 7.
+
+### C. Detect and report missing dependencies on plugin startup
+
+For example, if the IPython launch command can't be found, the Python plugin should show a modal that says "The Python plugin requires version 1.0 or newer of IPython. You can install this via Anaconda."
+
+This addresses issue 4.
+
+### D. Improve R installation
+
+* See if we can script the installation of Rserve rather than requiring user to run an R shell
+* Auto-detect install location on Windows (and allow override)
+
+This addresses issue 2.
 
