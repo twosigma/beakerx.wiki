@@ -12,6 +12,8 @@ This is a proposed plan for addressing #221
 
 ## Resolutions
 
+These are in order of priority. This is definitely open to discussion.
+
 ### A. Build native executables for each platform that bundle dependencies
 
 .app, .exe (and possibly .rpm/.deb) files that include JRE, Python (only necessary on Windows), and nginx. There are several options for this listed in [Issue #221](https://github.com/twosigma/beaker-notebook/issues/221)
@@ -44,9 +46,12 @@ This addresses issue 4.
 * See if we can script the installation of Rserve rather than requiring user to run an R shell
 * Auto-detect install location on Windows (and allow override)
 
-This addresses issue 2.
-
-## Alternate options
+### E. Docker image
 
 * Use Docker for a 'quick install' option on Linux
+
+This addresses issue 2.
+
+## Notes
+
 * .rpm/.deb bundles may be the lowest priority since Linux users are used to complex installs
