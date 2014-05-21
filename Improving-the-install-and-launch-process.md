@@ -16,6 +16,8 @@ This is a proposed plan for addressing #221
 
 .app, .exe (and possibly .rpm/.deb) files that include JRE, Python (only necessary on Windows), and nginx. There are several options for this listed in [Issue #221](https://github.com/twosigma/beaker-notebook/issues/221)
 
+Furthermore, once we have a self-contained native app, it can be distributed through the various app stores (Mac, Windows, and Ubuntu all have them).
+
 This addresses issues 1, 3, and 5.
 
 ### B. Include a simple GUI with reconnect and shut down buttons
