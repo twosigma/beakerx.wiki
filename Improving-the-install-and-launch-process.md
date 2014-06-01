@@ -31,7 +31,7 @@ Create a UI (presumably using Swing in our Java code) with a single window and t
 
 There should be a CLI flag to not show this GUI in headless environments.
 
-This wrapper app would also: notify and manage updates, handle crash reporting, provide access to the error log.
+This wrapper app would also: notify and manage updates, handle crash reporting, provide access to the error log.  For auto update see [Issue #138](https://github.com/twosigma/beaker-notebook/issues/138).
 
 This addresses issues 6 and 7.
 
