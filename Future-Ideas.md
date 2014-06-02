@@ -20,8 +20,8 @@
 # Auto Generate Backends for JVM, .NET CLI, LLVM IR
 Also it might be worthwhile exploring how to generate backends automatically for languages targeting the JVM, CLI and LLVM IR. This would help support many more languages without explicitly having to write the back end.
 
-# Make this Embeddable Framework to Use Around Other Projects
-Following is an example of such a framework.
+# Make this Embeddable Framework so it can be Use in Other Projects
+Following is an example give some ideas on functionality on how this can be achieved.
  * http://www.uberfireframework.org/
 
 Since you support HTML5, Mark Down and LaTeX perhaps this can also serve like a CMS which can be embedded into a larger framework.
