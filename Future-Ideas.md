@@ -24,11 +24,11 @@ Also it might be worthwhile exploring how to generate backends automatically for
 Following is an example of such a framework.
  * http://www.uberfireframework.org/
 
-Since you support HTML5 and LaTeX perhaps this can also serve like a CMS which can be embedded into a larger framework.
+Since you support HTML5, Mark Down and LaTeX perhaps this can also serve like a CMS which can be embedded into a larger framework.
 
 # Improved Processing of HFT data
 The main concerns here:
-1) GC Pause and gitter
-2) Latency and speed
-3) Inter cell data transfer and serialization performance
-4) System stability and ability to handle bursts in data arriving at a higher frequency and volume (Able to process few GB of streaming data per second at least.)
+1. GC Pause and gitter
+2. Latency and speed
+3. Inter cell data transfer and serialization performance
+4. System stability and ability to handle bursts in data arriving at a higher frequency and volume (Able to process few GB of streaming data per second at least.)
