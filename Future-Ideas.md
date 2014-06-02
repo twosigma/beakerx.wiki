@@ -1,14 +1,34 @@
 # Support Real-time data
 
-http://www.ankhor.com/en/
-http://www.reactive-streams.org/
-http://www.dadisp.com/
+* http://www.ankhor.com/en/
+* http://www.reactive-streams.org/
+* http://www.dadisp.com/
+* http://noflojs.org/
+* http://noflojs.org/noflo-ui/
+* https://github.com/kuujo/vertigo
+* http://verticleflow.partypeer.de/ui/
+* http://verticleflow.partypeer.de/
+* http://www.nextflow.io/
+* http://en.wikipedia.org/wiki/Dataflow_programming
+* http://en.wikipedia.org/wiki/Flow-based_programming
 
-http://noflojs.org/
-http://noflojs.org/noflo-ui/
-https://github.com/kuujo/vertigo
-http://verticleflow.partypeer.de/ui/
-http://verticleflow.partypeer.de/
-http://www.nextflow.io/
-http://en.wikipedia.org/wiki/Dataflow_programming
-http://en.wikipedia.org/wiki/Flow-based_programming
+# Support Live Books
+* http://www.wolfram.com/cdf/
+* https://www.gitbook.io/
+* https://github.com/mbutterick/pollen
+
+# Auto Generate Backends for JVM, .NET CLI, LLVM IR
+Also it might be worthwhile exploring how to generate backends automatically for languages targeting the JVM, CLI and LLVM IR. This would help support many more languages without explicitly having to write the back end.
+
+# Make this Embeddable Framework to Use Around Other Projects
+Following is an example of such a framework.
+ * http://www.uberfireframework.org/
+
+Since you support HTML5 and LaTeX perhaps this can also serve like a CMS which can be embedded into a larger framework.
+
+# Improved Processing of HFT data
+The main concerns here:
+1) GC Pause and gitter
+2) Latency and speed
+3) Inter cell data transfer and serialization performance
+4) System stability and ability to handle bursts in data arriving at a higher frequency and volume (Able to process few GB of streaming data per second at least.)
