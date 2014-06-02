@@ -1,1 +1,0 @@
-This is a mind bin of ideas that are bounced around that might be proposed to be added to Beaker Notebook.
