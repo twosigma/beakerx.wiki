@@ -11,6 +11,7 @@
 * http://www.nextflow.io/
 * http://en.wikipedia.org/wiki/Dataflow_programming
 * http://en.wikipedia.org/wiki/Flow-based_programming
+* Also some features from Scientific Workflow Systems (http://en.wikipedia.org/wiki/Scientific_workflow_system) can be borrowed
 
 # Support Live Books
 * http://www.wolfram.com/cdf/
