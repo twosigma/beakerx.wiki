@@ -32,3 +32,19 @@ The main concerns here:
  2. Latency and speed
  3. Inter cell data transfer and serialization performance
  4. System stability and ability to handle bursts in data arriving at a higher frequency and volume (Able to process few GB of streaming data per second at least.)
+
+# Support for Big Data processing systems
+* https://mahout.apache.org/
+* http://www.elasticsearch.org/
+* http://www.flexsearch.net/
+* http://0xdata.com/
+* http://spark.apache.org/
+* http://stratosphere.eu/
+
+# Support in Grid Computing systems
+Support cell evaluation to be calculated on grid computing system. Support multiple Grid computing systems.
+
+# Easy download and installation
+
+# Documentation
+Currently very thin
