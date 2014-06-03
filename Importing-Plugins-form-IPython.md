@@ -2,6 +2,8 @@ Beaker is set up to work with existing IPython kernels.  The following is the pr
 
 * In https://github.com/twosigma/beaker-notebook/tree/master/plugin/ipythonPlugins/src/dist, Copy and rename ipython to newlang.  Also rename the files inside that folder.
 
+* add it to https://github.com/twosigma/beaker-notebook/blob/master/plugin/settings.gradle and https://github.com/twosigma/beaker-notebook/blob/master/core/src/main/web/plugin/init/addevalplugins.js
+
 * Go through newlang.js and rename "ipython" to "newlang".
 
 * Go through the newlangPlugin launch script and change it to start your kernel.  How this works is different for various kernels.
