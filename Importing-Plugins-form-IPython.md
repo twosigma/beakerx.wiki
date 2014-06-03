@@ -4,5 +4,6 @@ Beaker is set up to work with existing IPython kernels.  The following is the pr
 
 * Go through newlang.js and rename "ipython" to "newlang".
 
-* Go through the newlangPlugin and change it to start your kernel.  How this works is different for various kernels.
+* Go through the newlangPlugin launch script and change it to start your kernel.  How this works is different for various kernels.
 
+This is pretty easy but it is not ideal.  One problem is copying the javascript (https://github.com/twosigma/beaker-notebook/issues/293).  We should actually have some kind of meta-plugin that generates all of them once.  The other problem is how the kernel is launched is variable, this is something the IPython team is addressing, as well as discovery of all installed kernels.
