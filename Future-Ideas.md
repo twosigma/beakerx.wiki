@@ -26,6 +26,8 @@ Following is an example give some ideas on functionality on how this can be achi
 
 Since you support HTML5, Mark Down and LaTeX perhaps this can also serve like a CMS which can be embedded into a larger framework.
 
+Also another use case would be that can a you want to use the computing cell or rendering functionality in an application.
+
 # Improved Processing of HFT data
 The main concerns here:
  1. GC Pause and gitter
@@ -45,6 +47,10 @@ The main concerns here:
 Support cell evaluation to be calculated on grid computing system. Support multiple Grid computing systems.
 
 # Easy download and installation
+May be through an installer, conda, easy_install, and / or pip.
 
 # Documentation
 Currently very thin
+
+# Rendering
+To be able to easily embed the functionality within application the rendering can be as components. Also the retain ability to change the renderer (I believe this is there in IPython). Also for HTML rendering make it so that it can be used from different web servers.
