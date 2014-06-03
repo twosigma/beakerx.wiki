@@ -6,7 +6,8 @@ build and run process
 * [Windows](https://github.com/twosigma/beaker-notebook/wiki/Windows-build-and-run)
 
 # Dev docs:
-* [Style Guide](https://github.com/twosigma/beaker-notebook/wiki/Style-Guide)	
+* [Style Guide](https://github.com/twosigma/beaker-notebook/wiki/Style-Guide)
+* [Supporting new IPython kernels](https://github.com/twosigma/beaker-notebook/wiki/Importing-Plugins-form-IPython)
 * [Create an OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Create-an-OutputDisplay)
 * [Front End Refactoring Notes](https://github.com/twosigma/beaker-notebook/wiki/Front-End-Refactoring-Notes)
 * [Unit Test OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Unit-Test-OutputDisplay)
