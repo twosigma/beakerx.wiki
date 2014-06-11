@@ -11,6 +11,7 @@ build and run process
 * [Create an OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Create-an-OutputDisplay)
 * [Front End Refactoring Notes](https://github.com/twosigma/beaker-notebook/wiki/Front-End-Refactoring-Notes)
 * [Unit Test OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Unit-Test-OutputDisplay)
+* [Integration Tests](https://github.com/twosigma/beaker-notebook/wiki/Running-the-Integration-tests)
 
 # Tech specs
 * [Initialization Plugin](https://github.com/twosigma/beaker-notebook/wiki/Initialization-plugin-spec)
