@@ -23,7 +23,7 @@ This has been tested only on Windows 8 so far:
 
 10) build beaker
 
-    cd beaker-notebook/core/config/builds/dev/
+    cd beaker-notebook
     gradle installApp
 
 11) run
