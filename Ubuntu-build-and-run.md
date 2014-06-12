@@ -62,7 +62,7 @@ This has been tested on Ubuntu 12.04 and 13.10.
     sudo apt-get install libzmq3-dbg libzmq3-dev libzmq3
 
     # build and run
-    cd beaker-notebook/core/config/builds/dev/
+    cd beaker-notebook
     gradle run
 
 If you get an error like this:
