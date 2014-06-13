@@ -10,7 +10,7 @@ This has been tested on Ubuntu 12.04, 13.10, and 14.04.
     
     sudo add-apt-repository ppa:cwchien/gradle
     sudo apt-get update
-    sudo apt-get install gradle-1.11
+    sudo apt-get install gradle-1.12
     cd /usr/lib/jvm
     sudo ln -s java-7-oracle default-java
     sudo apt-get install git
