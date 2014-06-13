@@ -22,7 +22,7 @@ This has been tested on Ubuntu 12.04, 13.10, and 14.04.
     #clone from github
     git clone https://github.com/twosigma/beaker-notebook.git
 
-    sudo apt-get install -y python-software-properties python g++ make
+    sudo apt-get install -y python g++ make
 
     # npm
     sudo add-apt-repository ppa:chris-lea/node.js
