@@ -27,7 +27,7 @@ This has been tested on Ubuntu 12.04, 13.10, and 14.04.
     # npm
     sudo add-apt-repository ppa:chris-lea/node.js
     sudo apt-get update
-    sudo apt-get install nodejs # nodejs -v = 0.10.26
+    sudo apt-get install nodejs # nodejs -v = 0.10.28
 
     # for R
     sudo add-apt-repository ppa:marutter/rrutter
