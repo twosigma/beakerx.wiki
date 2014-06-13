@@ -17,7 +17,7 @@ This has been tested on Ubuntu 12.04, 13.10, and 14.04.
     #nginx
     sudo add-apt-repository ppa:nginx/stable
     sudo apt-get update
-    sudo apt-get install nginx # nginx -v = 1.4.5
+    sudo apt-get install nginx # nginx -v = 1.6.0
 
     #clone from github
     git clone https://github.com/twosigma/beaker-notebook.git
