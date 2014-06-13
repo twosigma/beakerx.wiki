@@ -1,4 +1,4 @@
-This has been tested on Ubuntu 12.04 and 13.10.
+This has been tested on Ubuntu 12.04, 13.10, and 14.04.
 
     #various dependencies
     sudo apt-get install python-software-properties
