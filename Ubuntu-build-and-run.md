@@ -37,10 +37,15 @@ This has been tested on Ubuntu 12.04, 13.10, and 14.04.
     install.packages('Rserve')
     install.packages('ggplot2')
 
+    # for zmq, needed by ipython and iruby
+    sudo add-apt-repository ppa:chris-lea/zeromq
+    sudo apt-get update
+    sudo apt-get install libzmq3-dbg libzmq3-dev libzmq3
+
     # for ipython:
     sudo apt-get install python-pip python-dev
     sudo pip install ipython jinja2 tornado # ipython -v = 1.2.0
-    sudo pip install pyzmq --install-option="--zmq=bundled" # see below for possibly better way to get zmq
+    sudo pip install pyzmq
     sudo apt-get install python-matplotlib python-scipy python-pandas
 
     # for julia:
@@ -56,9 +61,6 @@ This has been tested on Ubuntu 12.04, 13.10, and 14.04.
     sudo apt-get install ruby1.9.1 ruby1.9.1-dev
     # make sure you do not have ruby 1.8, remove it if you do
     sudo gem install iruby
-    sudo add-apt-repository ppa:chris-lea/zeromq
-    sudo apt-get update
-    sudo apt-get install libzmq3-dbg libzmq3-dev libzmq3
 
     # build and run
     cd beaker-notebook
