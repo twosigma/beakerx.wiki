@@ -19,9 +19,6 @@ This has been tested on Ubuntu 12.04, 13.10, and 14.04.
     sudo apt-get update
     sudo apt-get install nginx # nginx -v = 1.6.0
 
-    #clone from github
-    git clone https://github.com/twosigma/beaker-notebook.git
-
     sudo apt-get install -y python g++ make
 
     # npm
@@ -61,6 +58,9 @@ This has been tested on Ubuntu 12.04, 13.10, and 14.04.
     sudo apt-get install ruby1.9.1 ruby1.9.1-dev
     # make sure you do not have ruby 1.8, remove it if you do
     sudo gem install iruby
+
+    #clone from github
+    git clone https://github.com/twosigma/beaker-notebook.git
 
     # build and run
     cd beaker-notebook
