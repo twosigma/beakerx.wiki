@@ -23,7 +23,7 @@ Beaker includes the [Google Analytics](https://developers.google.com/analytics/r
 
 ## Access to the Data
 
-The standard information is easily accessible in GA.  The custom events are harder to find.  In Google Analytics, go into the Customization tab.  There are three custom reports used, and each one has a single metric and dimension.  The pairs are:
+The standard information is easily accessible in GA.  The custom events are harder to find.  In Google Analytics, go into the Customization tab.  There are three custom reports used, and each one has a single metric and dimension.  The pairs are (metric on the left, dimension on the right):
 * "beaker app start count" / "beakerVersion"
 * "evaluation count" / "pluginName"
 * "file open" / "notebookType"
