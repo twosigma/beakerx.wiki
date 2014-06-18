@@ -38,7 +38,7 @@ Beaker can run a variety of backend languages that must be installed independent
 
 ###Python
 Our Python plugin uses the [IPython](http://ipython.org/ipython-doc/stable/install/install.html) kernel and notebook server. The easiest way to install this is using [Anaconda](https://store.continuum.io/cshop/anaconda/). The default install should give you everything you need.
-We have only tested the Python 2.7 version, not 3.4.
+We have only tested the Python 2.7 version with the graphical installer.
 
 ###Julia
 Download [Julia](http://julialang.org/downloads/) and then in a Julia REPL say
