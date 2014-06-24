@@ -14,6 +14,7 @@ In addition, the Beaker application reports the following events to Google Analy
 * Application start (version string, eg "v0.52.4")
 * Cell evaluation (language plugin eg "R" or "IPython")
 * Notebook open (source type eg "file" or "ipynb")
+* Tick (count of 1-minute intervals that UI events 'click' or 'keypress' take place)
 
 The notebook open event reports not the filename, but just whether the notebook was opened from a file, or converted from an IPython notebook.
 
