@@ -1,69 +1,9 @@
 This has been tested on Ubuntu 12.04, 13.10, and 14.04.
 
-    #various dependencies
-    sudo apt-get install python-software-properties
-
-    #Java 7
-    sudo add-apt-repository ppa:webupd8team/java
-    sudo apt-get update
-    sudo apt-get install oracle-java7-installer # javac -v = 1.7.XXX
-    
-    sudo add-apt-repository ppa:cwchien/gradle
-    sudo apt-get update
-    sudo apt-get install gradle-1.12
-    # (cd /usr/lib/jvm; sudo ln -s java-7-oracle default-java) # not needed anymore
     sudo apt-get install git
-
-    #nginx
-    sudo add-apt-repository ppa:nginx/stable
-    sudo apt-get update
-    sudo apt-get install nginx # nginx -v = 1.6.0
-
-    sudo apt-get install -y python g++ make
-
-    # npm
-    sudo add-apt-repository ppa:chris-lea/node.js
-    sudo apt-get update
-    sudo apt-get install nodejs # nodejs -v = 0.10.28
-
-    # for R
-    sudo add-apt-repository ppa:marutter/rrutter
-    sudo apt-get update
-    sudo apt-get install r-base r-base-dev # R -v = 3.1.0
-    # run R in a terminal and say
-    install.packages('Rserve')
-    install.packages('ggplot2')
-
-    # for zmq, needed by ipython and iruby
-    sudo add-apt-repository ppa:chris-lea/zeromq
-    sudo apt-get update
-    sudo apt-get install libzmq3-dbg libzmq3-dev libzmq3
-
-    # for ipython:
-    sudo apt-get install python-pip python-dev
-    sudo pip install ipython jinja2 tornado # ipython -v = 1.2.0
-    sudo pip install pyzmq
-    sudo apt-get install python-matplotlib python-scipy python-pandas
-
-    # for julia:
-    sudo add-apt-repository ppa:staticfloat/juliareleases
-    sudo add-apt-repository ppa:staticfloat/julia-deps
-    sudo apt-get update
-    sudo apt-get install julia
-    # then run julia in a terminal (not emacs) and say:
-    Pkg.add("IJulia")
-    Pkg.add("Gadfly")
-
-    # for Ruby:
-    sudo apt-get install ruby1.9.1 ruby1.9.1-dev
-    # make sure you do not have ruby 1.8, remove it if you do
-    sudo gem install iruby
-
-    #clone from github
     git clone https://github.com/twosigma/beaker-notebook.git
-
-    # build and run
     cd beaker-notebook
+    . launcher/ubuntu/install-dependencies.sh
     gradle run
 
 If you get an error like this:
