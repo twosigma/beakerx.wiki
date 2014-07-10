@@ -23,7 +23,7 @@ in _beaker.pref.json_:
   "_remove-notebook-cell-menu-plugins": ["B"]
 }
 ```
-then the final config value for "cell-menu-plugin" is going to be `["A", "C", "D"]`.
+then the final config value for "notebook-cell-menu-plugin" is going to be `["A", "C", "D"]`.
 
 ### Plugin Types
 
@@ -35,4 +35,4 @@ There are four different kinds of javascript that can be loaded during initializ
 
 ### How to Add a File
 
-???
+The values in the list are URLs that are loaded by the client.  They can refer to files that are hosted anywhere on the net, or are served from the local filesystem by the Beaker core server.  If you want to add a file you can copy it to the same location as Beaker's native plugins:  `src/main/web/plugin`.  The web directory is the root of the server, so a value for "A" above would be "./plugin/menu/file.js" and if you add a new file it would be similar, depending on where in there you put it.
