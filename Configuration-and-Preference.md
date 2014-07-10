@@ -7,7 +7,7 @@ At run time, when beaker server starts, configuration will be generated from bot
 
 Essentially, the merging is something like the following:
 * If a setting is missing or is null in the beaker.pref, then the setting in beaker.conf is used.
-* If a setting if an array, then the array in the beaker.pref will be appended to the array specified in beaker.conf. Additionally, each element in an array that is prefixed with `_remove-` in beaker.pref will be removed from the final result.
+* If a setting if an array, then the array in the beaker.pref will be appended to the array specified in beaker.conf. Additionally, each element in an array that is prefixed with `remove--` in beaker.pref will be removed from the final result.
 
 For example,
 in _beaker.conf.json_:
@@ -20,7 +20,7 @@ in _beaker.pref.json_:
 ```
 {
   "notebook-cell-menu-plugins": ["D"],
-  "_remove-notebook-cell-menu-plugins": ["B"]
+  "remove--notebook-cell-menu-plugins": ["B"]
 }
 ```
 then the final config value for "notebook-cell-menu-plugin" is going to be `["A", "C", "D"]`.
