@@ -24,3 +24,15 @@ in _beaker.pref.json_:
 }
 ```
 then the final config value for "cell-menu-plugin" is going to be `["A", "C", "D"]`.
+
+### Plugin Types
+
+There are four different kinds of javascript that can be loaded during initialization:
+* init
+* control-panel-menu-plugins
+* notebook-app-menu-plugins
+* notebook-cell-menu-plugins
+
+### How to Add a File
+
+???
