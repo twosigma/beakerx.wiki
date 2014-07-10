@@ -13,14 +13,14 @@ For example,
 in _beaker.conf.json_:
 ```
 {
-  "cell-menu-plugins": ["A", "B", "C"]
+  "notebook-cell-menu-plugins": ["A", "B", "C"]
 }
 ```
 in _beaker.pref.json_:
 ```
 {
-  "cell-menu-plugins": ["D"],
-  "_remove-cell-menu-plugins": ["B"]
+  "notebook-cell-menu-plugins": ["D"],
+  "_remove-notebook-cell-menu-plugins": ["B"]
 }
 ```
 then the final config value for "cell-menu-plugin" is going to be `["A", "C", "D"]`.
