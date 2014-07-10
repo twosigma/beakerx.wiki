@@ -1,7 +1,7 @@
 The configuration beaker uses comes from 2 places:
 
 1. [beaker.conf.json](https://github.com/twosigma/beaker-notebook/blob/master/core/config/beaker.conf.json) in the install directory.
-2. a beaker.pref.json file in the `.beaker` directory.
+2. a beaker.pref.json file in the `~/.beaker` directory.
 
 At run time, when beaker server starts, configuration will be generated from both. The settings in `beaker.conf.json` will be treated as the default, and what come out of `beaker.pref.json` will override the default. 
 
@@ -35,4 +35,4 @@ There are four different kinds of javascript that can be loaded during initializ
 
 ### How to Add a File
 
-The values in the list are URLs that are loaded by the client.  They can refer to files that are hosted anywhere on the net, or are served from the local filesystem by the Beaker core server.  If you want to add a file you can copy it to the same location as Beaker's native plugins:  `src/main/web/plugin`.  The web directory is the root of the server, so a value for "A" above would be "./plugin/menu/file.js" and if you add a new file it would be similar, depending on where in there you put it.
+The values in the list are URLs that are loaded by the client.  They can refer to files that are hosted anywhere on the net, or are served from the local filesystem by the Beaker core server.  If you want to add a file you can copy it to the same location as Beaker's native plugins:  `src/main/web/plugin` in the install directory.  The web directory is the root of the server, so a value for "A" above would be "./plugin/menu/file.js" and if you add a new file it would be similar, depending on where in there you put it.
