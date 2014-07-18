@@ -21,7 +21,7 @@ build and run process
 * [OutputDisplay] (https://github.com/twosigma/beaker-notebook/wiki/OutputDisplay-spec)
 * [Session Model](https://github.com/twosigma/beaker-notebook/wiki/Session-model-spec)
 * [REST API](https://github.com/twosigma/beaker-notebook/wiki/REST-API)
-* [Plot API Reference](https://github.com/twosigma/beaker-notebook/wiki/Plot-Documentation)
+* [Plot Documentation](https://github.com/twosigma/beaker-notebook/wiki/Plot-Documentation)
 
 # Functional specs
 * [Options for notebook sharing](https://github.com/twosigma/beaker-notebook/wiki/Options-for-notebook-sharing)
