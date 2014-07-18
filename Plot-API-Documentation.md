@@ -1,0 +1,1 @@
+This document describes the usage of the Plot output display in Beaker.
