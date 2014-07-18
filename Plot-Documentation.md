@@ -1,4 +1,4 @@
-This document describes the usage of the Plot OutputDisplay in Beaker. The Plot OutputDisplay accepts a JSON object as the data to render. The following specifies the expected JSON attributes for Plot.
+This document describes the usage of the Plot OutputDisplay in Beaker. The Plot OutputDisplay accepts a JSON object as the data to render. The following are the expected JSON attributes for Plot.
 
 <a>#</a> **type (required) :**  String
 
