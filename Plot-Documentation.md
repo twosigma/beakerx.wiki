@@ -14,7 +14,7 @@ Show the plot with the give title.
 
 Show the plot with a label for the x-axis / y-axis.
 
-<a>#</a> **xCursor / yCursor:** Object { style : _String_, color : _String_, width : _Number_ }
+<a>#</a> **xCursor / yCursor :** Object { style : _String_, color : _String_, width : _Number_ }
 
 Show cursor indication for the mouse's x / y position.
 
@@ -30,7 +30,7 @@ The margin attribute allows you to specify a margin percentage with respect to t
 
 A token identifies the value type of x-axis / y-axis. Supported values are "ordinal" (e.g. number values) and "nominal" (e.g. for categories).
 
-<a>#</a> **xScale / yScale:** Object { type : _String_, base : _Number_ }
+<a>#</a> **xScale / yScale :** Object { type : _String_, base : _Number_ }
 
 Specify the scale for the x-axis / y-axis. Supported types are "linear" and "log". If the type is "log", an additional base can be specified. The default base is 10.
 
