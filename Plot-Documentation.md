@@ -18,9 +18,13 @@ Show the plot with a label for the x-axis / y-axis.
 
 Show cursor indication for the mouse's x / y position.
 
-<a>#</a> **range :** Object { xmin : _Number_, xmax : _Number_, ymin : _Number_, ymax : _Number_ }
+<a>#</a> **focus :** Object { xl : _Number_, xr : _Number_, yl : _Number_, yr : _Number_ }
 
-Range specifies the data range, which controls the interaction boundaries of the plot. Plot will automatically fit the data into the display region, unless this attribute is explicitly set.
+The data region to be focused at. The focus will be reset to this object when double click (reset focus event) is triggered.
+
+<a>#</a> **range :** Object { xl : _Number_, xr : _Number_, yl : _Number_, yr : _Number_ }
+
+The range of the data. This controls the interaction boundaries of the plot. Plot will automatically fit the data into the display region, unless this attribute is explicitly set.
 
 <a>#</a> **margin :** Object { bottom : _Number_, top : _Number_, left : _Number_, right : _Number_ }
 
