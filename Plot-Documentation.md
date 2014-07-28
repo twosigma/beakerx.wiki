@@ -34,7 +34,11 @@ A token identifies the value type of x-axis / y-axis. Supported values are "ordi
 
 Specify the scale for the x-axis / y-axis. Supported types are "linear" and "log". If the type is "log", an additional base can be specified. The default base is 10.
 
-<a>#</a> **use_tool_tip :** _Boolean_
+<a>#</a> **showLegend :** _Boolean_
+
+Enable/disable the legend box. The default value is _false_.
+
+<a>#</a> **useToolTip :** _Boolean_
 
 Enable/disable the tooltips. The default value is _false_.
 
@@ -60,19 +64,19 @@ The name of the data group to be displayed in the legend box.
 
 The color that should be applied to all the elements of the group. (Supported types: all)
 
-<a>#</a> **color_opacity :**  _String_
+<a>#</a> **colorOpacity :**  _String_
 
 The color opacity that should be applied to all the elements of the group. Note that this opacity does not affect the outline opacity below. (Supported types: all)
 
-<a>#</a> **outline_color :** _Number_
+<a>#</a> **outlineColor :** _Number_
 
 The color that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
 
-<a>#</a> **outline_opacity :** _Number_
+<a>#</a> **outlineOpacity :** _Number_
 
 The opacity that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
 
-<a>#</a> **outline_width :** _Number_
+<a>#</a> **outlineWidth :** _Number_
 
 The stroke width that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
 
@@ -129,19 +133,19 @@ The height of the plotted shapes. (Supported types: "bar", "river")
 
 The color that should be applied to this single element. (Supported types: all)
 
-<a>#</a> **outline_color (required):** _String_
+<a>#</a> **outlineColor (required):** _String_
 
 The outline color that should be applied to this single element. (Supported types: "bar", "river", "point", "constband")
 
-<a>#</a> **color_opacity :**  _String_
+<a>#</a> **colorOpacity :**  _String_
 
 The color opacity that should be applied to this single element. Note that this opacity does not affect the outline opacity below. (Supported types: all)
 
-<a>#</a> **outline_opacity :** _Number_
+<a>#</a> **outlineOpacity :** _Number_
 
 The opacity that should be applied to the outline of this single element. (Supported types: "bar", "river", "point", "constband")
 
-<a>#</a> **outline_width :** _Number_
+<a>#</a> **outlineWidth :** _Number_
 
 The stroke width that should be applied to the outline of this single element. (Supported types: "bar", "river", "point", "constband")
 
@@ -159,9 +163,12 @@ The type of the element. (Supported types: "constline", "constband")
 ### Rendering type specific attributes
 
 <a>#</a> **x1 / y1:** _Number_
+
+The range start of the constant band. "x1", "y1" apply to constant band of type "x", "y" respectively. (Supported types: "constband")
+
 <a>#</a> **x2 / y2:** _Number_
 
-The range of the constant band. "x1", "x2" apply to type "x" constant band. "y1", "y2" apply to type "y" constant band. (Supported types: "constband")
+The range end of the constant band. "x2", "y2" apply to constant band of type "x", "y" respectively. (Supported types: "constband")
 
 <a>#</a> **rotate :** _Number_
 
