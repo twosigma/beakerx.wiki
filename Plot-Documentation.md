@@ -129,11 +129,11 @@ The second y value of the point. Certain rendering types require / optionally ta
 
 The height of the plotted shapes. (Supported types: "bar", "river")
 
-<a>#</a> **color (required):** _String_
+<a>#</a> **color :** _String_
 
 The color that should be applied to this single element. (Supported types: all)
 
-<a>#</a> **outlineColor (required):** _String_
+<a>#</a> **outlineColor :** _String_
 
 The outline color that should be applied to this single element. (Supported types: "bar", "river", "point", "constband")
 
