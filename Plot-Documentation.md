@@ -46,7 +46,7 @@ Enable/disable the legend box. The default value is _false_.
 
 Enable/disable the tooltips. The default value is _false_.
 
-<a>#</a> **data :** _Array_ [ { group 1 }, { group 2 }, { group 3 }, ...]
+<a>#</a> **data (required):** _Array_ [ { group 1 }, { group 2 }, { group 3 }, ...]
 
 The data that is going to be rendered in the plot. The Beaker Plot accepts an array of data groups to be rendered. Each group is a JSON object including some of the following attributes. See data specification below for details.
 
