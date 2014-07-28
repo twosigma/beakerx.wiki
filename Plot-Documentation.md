@@ -28,7 +28,7 @@ The margin attribute allows you to specify a margin percentage with respect to t
 
 <a>#</a> **xType / yType :** _String_
 
-A token identifies the value type of x-axis / y-axis. Supported values are "ordinal" (e.g. number values) and "nominal" (e.g. for categories).
+A token identifies the value type of x-axis / y-axis. Supported values are "ordinal" (e.g. number values) and "time" (e.g. for time plot).
 
 <a>#</a> **xScale / yScale :** Object { type : _String_, base : _Number_ }
 
@@ -38,11 +38,135 @@ Specify the scale for the x-axis / y-axis. Supported types are "linear" and "log
 
 Enable/disable the tooltips. The default value is _false_.
 
-<a>#</a> **data :** Array
+<a>#</a> **data :** _Array_ [ { group 1 }, { group 2 }, { group 3 }, ...]
 
-The data that is going to be rendered in the plot. See below for details.
+The data that is going to be rendered in the plot. The Beaker Plot accepts an array of data groups to be rendered. Each group is a JSON object including some of the following attributes. See data specification below for details.
 
 
 
 ## Data Specification
+
+Here we give the JSON format for the data groups. Note that not all attributes apply to all rendering types. See "Supported types" for details.
+
+<a>#</a> **type :**  _String_
+
+The rendering type of the data group. The supported values are "line", "bar", "stem", "river", "point", "text", "constline", "constband". If not specified, the default value is "line".
+
+<a>#</a> **legend:**  _String_
+
+The name of the data group to be displayed in the legend box.
+
+<a>#</a> **color :**  _String_
+
+The color that should be applied to all the elements of the group. (Supported types: all)
+
+<a>#</a> **color_opacity :**  _String_
+
+The color opacity that should be applied to all the elements of the group. Note that this opacity does not affect the outline opacity below. (Supported types: all)
+
+<a>#</a> **outline_color :** _Number_
+
+The color that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
+
+<a>#</a> **outline_opacity :** _Number_
+
+The opacity that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
+
+<a>#</a> **outline_width :** _Number_
+
+The stroke width that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
+
+<a>#</a> **width :** _Number_
+
+The width that should be applied to all the elements of the group. (Supported types: "line", "bar", "constline")
+
+<a>#</a> **size :** _Number_
+
+The size that should be applied to all the elements of the group. (Supported types: "point")
+
+<a>#</a> **style :**  _String_
+
+The rendering style for the data group. Style has different effect for different rendering types, which are given below. (Supported types: "line", "stem", "point")
+* line : "solid", "dash", "dot", "dashdot", "longdash"
+* stem : same as line
+* point : "rect", "circle", "diamond"
+
+<a>#</a> **interpolation :**  _String_
+
+The interpolation method for rendering consecutive elements. The accepted values are "none", "linear".(Supported types: "line", "river")
+
+<a>#</a> **elements (required):**  _Array_ [ { element 1 }, { element 2 }, { element 3 }, ...]
+
+The elements to be drawn. Each element is a JSON object. See element specification below in details.
+
  
+## Element Specification
+
+Element object specification is similar for different rendering types in most cases. However slight differences exist for different rendering types. See "Supported types" for details.
+
+### Common attributes
+
+<a>#</a> **x :** _Number_
+
+The x coordinate of a element point. (Supported types: all except "constband")
+
+<a>#</a> **y :** _Number_
+
+The y coordinate of a element point. (Supported types: all except "constband")
+
+<a>#</a> **y2 :** _Number_
+
+The second y value of the point. Certain rendering types require / optionally take this value. The value of y2 must satisfy y2 < y.
+* stem : Gives the stem height
+* bar : Gives the bar height
+* river : Gives the river height
+
+<a>#</a> **height :** _Number_
+
+The height of the plotted shapes. (Supported types: "bar", "river")
+
+<a>#</a> **color (required):** _String_
+
+The color that should be applied to this single element. (Supported types: all)
+
+<a>#</a> **outline_color (required):** _String_
+
+The outline color that should be applied to this single element. (Supported types: "bar", "river", "point", "constband")
+
+<a>#</a> **color_opacity :**  _String_
+
+The color opacity that should be applied to this single element. Note that this opacity does not affect the outline opacity below. (Supported types: all)
+
+<a>#</a> **outline_opacity :** _Number_
+
+The opacity that should be applied to the outline of this single element. (Supported types: "bar", "river", "point", "constband")
+
+<a>#</a> **outline_width :** _Number_
+
+The stroke width that should be applied to the outline of this single element. (Supported types: "bar", "river", "point", "constband")
+
+<a>#</a> **width :** _Number_
+
+The width that should be applied to this single element. (Supported types: "line", "bar", "constline")
+
+<a>#</a> **type :** _String_
+
+The type of the element. (Supported types: "constline", "constband")
+* constline : Gives the direction of the constant line. Accepted types are "x" and "y".
+* constband : Gives the direction of the constant band. Accepted types are "x" and "y".
+
+
+### Rendering type specific attributes
+
+<a>#</a> **x1 / y1:** _Number_
+<a>#</a> **x2 / y2:** _Number_
+
+The range of the constant band. "x1", "x2" apply to type "x" constant band. "y1", "y2" apply to type "y" constant band. (Supported types: "constband")
+
+<a>#</a> **rotate :** _Number_
+
+The rotation degree of the text, in clockwise direction. (Supported types: "text")
+
+<a>#</a> **v :** _String_
+
+The text to be displayed. (Supported types: "text")
