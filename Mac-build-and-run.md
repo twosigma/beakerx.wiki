@@ -51,10 +51,13 @@ Download [Julia](http://julialang.org/downloads/) and then in a Julia REPL say
     Pkg.add("IJulia")
 
 ### R
-Install [R](http://cran.r-project.org/bin/macosx/) and [XQuartz](http://xquartz.macosforge.org/landing/) then run R and say:
+Install [R](http://cran.r-project.org/bin/macosx/) (we require v3.0.2 or higher) and [XQuartz](http://xquartz.macosforge.org/landing/) then run R and say:
 
     install.packages('Rserve')
     install.packages('ggplot2')
+    install.packages('devtools')
+    install.packages('RCurl')
+    install.packages('RJSONIO')
 
 (Each of these commands has some interactive prompts.  Pick a server and answer "yes" if it asks about installing a personal version or creating a directory.)
 
