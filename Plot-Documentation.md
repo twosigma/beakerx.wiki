@@ -58,7 +58,7 @@ Here we give the JSON format for the data groups. Note that not all attributes a
 
 <a>#</a> **type :**  _String_
 
-The rendering type of the data group. The supported values are "line", "bar", "stem", "river", "point", "text", "constline", "constband". If not specified, the default value is "line".
+The rendering type of the data group. The supported values are "line", "bar", "stem", "area", "point", "text", "constline", "constband". If not specified, the default value is "line".
 
 <a>#</a> **legend:**  _String_
 
@@ -74,15 +74,15 @@ The color opacity that should be applied to all the elements of the group. Note 
 
 <a>#</a> **outlineColor :** _Number_
 
-The color that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
+The color that should be applied to the outline of the drawing shapes. (Supported types: "bar", "area", "point", "constband")
 
 <a>#</a> **outlineOpacity :** _Number_
 
-The opacity that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
+The opacity that should be applied to the outline of the drawing shapes. (Supported types: "bar", "area", "point", "constband")
 
 <a>#</a> **outlineWidth :** _Number_
 
-The stroke width that should be applied to the outline of the drawing shapes. (Supported types: "bar", "river", "point", "constband")
+The stroke width that should be applied to the outline of the drawing shapes. (Supported types: "bar", "area", "point", "constband")
 
 <a>#</a> **width :** _Number_
 
@@ -101,7 +101,7 @@ The rendering style for the data group. Style has different effect for different
 
 <a>#</a> **interpolation :**  _String_
 
-The interpolation method for rendering consecutive elements. The accepted values are "none", "linear".(Supported types: "line", "river")
+The interpolation method for rendering consecutive elements. The accepted values are "none", "linear".(Supported types: "line", "area")
 
 <a>#</a> **elements (required):**  _Array_ [ { element 1 }, { element 2 }, { element 3 }, ...]
 
@@ -131,7 +131,7 @@ The second y value of the point. Certain rendering types require / optionally ta
 
 <a>#</a> **height :** _Number_
 
-The height of the plotted shapes. (Supported types: "bar", "river")
+The height of the plotted shapes. (Supported types: "bar", "area")
 
 <a>#</a> **color :** _String_
 
@@ -139,7 +139,7 @@ The color that should be applied to this single element. (Supported types: all)
 
 <a>#</a> **outlineColor :** _String_
 
-The outline color that should be applied to this single element. (Supported types: "bar", "river", "point", "constband")
+The outline color that should be applied to this single element. (Supported types: "bar", "area", "point", "constband")
 
 <a>#</a> **colorOpacity :**  _String_
 
@@ -147,11 +147,11 @@ The color opacity that should be applied to this single element. Note that this 
 
 <a>#</a> **outlineOpacity :** _Number_
 
-The opacity that should be applied to the outline of this single element. (Supported types: "bar", "river", "point", "constband")
+The opacity that should be applied to the outline of this single element. (Supported types: "bar", "area", "point", "constband")
 
 <a>#</a> **outlineWidth :** _Number_
 
-The stroke width that should be applied to the outline of this single element. (Supported types: "bar", "river", "point", "constband")
+The stroke width that should be applied to the outline of this single element. (Supported types: "bar", "area", "point", "constband")
 
 <a>#</a> **width :** _Number_
 
