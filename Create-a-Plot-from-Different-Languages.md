@@ -11,6 +11,14 @@ You may use the plot by writing code to generate the JSON object that matches th
 
 JavaScript plugin may return the plot object as a string. You need to change the plugin to treat the string as a JSON object.
 
+In the javascript.js plugin, you may change the line that turns the output into a string as follows:
+```javascript
+//modelOutput.result = "" + eval(code)
+modelOutput.result = eval(code)
+```
+
+After the change you shall be able to pass the plot JSON object to the Beaker Plot as below:
+
 ```javascript
 var plot = {
 	'type': 'Plot',
@@ -32,7 +40,8 @@ plot
 
 The dumps function gives a JSON string. The Python plugin may return the result as a string embedded in the HTML document. You need to change the plugin to parse the HTML and figure out the JSON string, and then treat it as a JSON object.
 
-In the ipython.js plugin, you may write
+In the ipython.js plugin, you may fetch the "pre" tag that contains the JSON string and evaluate it as JSON object:
+
 ```javascript
 var pre = $(elem[0]).find("pre").text();
 var obj = eval("(" + eval(pre) + ")");
@@ -40,6 +49,8 @@ if (obj.type === "Plot") {
    modelOutput.result = obj;
 }
 ```
+
+Then the python dumps output can be recognized as a JSON plot object and passed to the Beaker Plot.
 
 ```python
 import json
