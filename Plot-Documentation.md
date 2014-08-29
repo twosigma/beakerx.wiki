@@ -10,9 +10,9 @@ The only accepted value is "Plot" (case sensitive).
 
 Show the plot with the give title.
 
-<a>#</a> **xLabel / yLabel :** _String_
+<a>#</a> **xAxis / yAxis :** Object { type : _String_, label : _String_, base : _Number_ }
 
-Show the plot with a label for the x-axis / y-axis.
+Define the plot's x and y axis. The type string selects the scale, and can be one of the following : linear, log, time. If the type is _log_, you may optionally give a base value for the log function, which is default to 10.
 
 <a>#</a> **xCursor / yCursor :** Object { style : _String_, color : _String_, width : _Number_ }
 
