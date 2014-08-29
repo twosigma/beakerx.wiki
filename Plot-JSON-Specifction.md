@@ -1,14 +1,5 @@
 This document describes the usage of the Plot OutputDisplay in Beaker. The Plot OutputDisplay accepts a JSON object that carries the option parameters of the plot and the data to be rendered. This document gives the expected JSON format for Plot.
 
-## Create a Plot from Different Languages
-
-You may use the plot by writing code to generate the JSON object that matches the plot's JSON format. You may do this in any langauge of your choice, as long as the following two hold:
-
-* You native language creates the valid JSON object expected by the plot. Usually there are native way in the language to create JSON, e.g. in python you may use json.dumps().
-* The object is passed properly to the plot output display. This requires the evaluator of your language to be able to recognized the JSON as a plot object and serialize it correctly. Check the evaluator document if possible.
-
-
-
 ## Plot Specification
  
 <a>#</a> **type (required) :**  _String_
