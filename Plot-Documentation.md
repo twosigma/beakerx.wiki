@@ -106,7 +106,6 @@ Element object specification is similar for different rendering types in most ca
 
 The element parameters have higher priority than the item parameters. For example, you may set the entire item to be rendered in blue, but one of its elements to be rendered in red, by setting item.color to blue, and this element.color to red. 
 
-### Common attributes
 
 <a>#</a> **x :** _Number_
 
@@ -154,8 +153,6 @@ The type of the element. (Supported types: "constline", "constband")
 * constline : Gives the direction of the constant line. Accepted types are "x" and "y".
 * constband : Gives the direction of the constant band. Accepted types are "x" and "y".
 
-
-### Rendering type specific attributes
 
 <a>#</a> **x2 / y2:** _Number_
 
