@@ -1,7 +1,7 @@
 | param | example |
 | ------------- | ------------- |
 | uri  | `file:/path/to/notebook.bkr`, `http://foo.io/bar.bkr`  |
-| type  | `file`, `http`  |
+| type  | `file`, `http`  (if this is omitted then guess from uri) |
 | readOnly  | `true`, `false`  |
 | format  | `bkr`, `ipynb`  |
 
