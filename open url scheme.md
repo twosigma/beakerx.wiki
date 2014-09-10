@@ -4,3 +4,7 @@
 | type  | `file`, `http`  |
 | readOnly  | `true`, `false`  |
 | format  | `bkr`, `ipynb`  |
+
+So for example,
+
+    #/open?uri=file:config%2Ftutorials%2Fipython-examples.bkr&readOnly=true
