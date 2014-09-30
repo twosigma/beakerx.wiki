@@ -14,7 +14,7 @@ Install JDK 7 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
 
 [Homebrew](http://brew.sh/) is a package manager for development tools for Mac.  Open a terminal and run the following command and follow the instructions:
 
-    ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 ###Gradle, NPM, and Nginx
 
