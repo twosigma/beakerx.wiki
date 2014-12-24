@@ -16,4 +16,8 @@ Edit `core/src/main/web/plugin/init/addevalplugins.js` and add yours to the list
 
 ### Modify
 
-  Use search inside the files and change the names of the contents for your new language as well.
+Search inside the plugin files and change the names of the contents for your new language.  Make the python script start your HTTP server, and match up the REST calls from the client to your server.  That's it!
+
+### Let us know
+
+We are very interested in hearing about your work with Beaker, as well as any problems or questions you have.
