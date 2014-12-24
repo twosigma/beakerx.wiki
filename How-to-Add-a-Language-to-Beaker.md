@@ -1,4 +1,4 @@
-Beaker supports many languages and has a plugin API so you can add your own.     The current procedure and API have serious weaknesses and we plan on making major changes for version 2.0, though some problems can be fixed before then.
+Beaker supports many languages and has a plugin API so you can add your own.     The current procedure and API have serious weaknesses and we plan on making major changes for version 2.0, though hopefully some problems can be fixed before then.
 
 The main requirement is that you are able to wrap an HTTP server around your language, so that Beaker can send code to it for evaluation.
 
