@@ -2,3 +2,8 @@ Beaker supports many languages and has a plugin API so you can add your own.  Th
 
 For example the [F# plugin](https://github.com/BayardRock/FsBeaker) was implemented by a 3rd party and is distributed independently of Beaker.
 
+This guide does not assume you are able to compile Beaker, you just need a working downloaded application.  You will probably need to compile/develop in your own language.
+
+# Copy an Existing Plugin
+
+Use an existing langauge as a starting point.  Python3 is the canonical IPython language, and if you have an IPython-style server for your language then this is a good choice to copy.  Otherwise, use Groovy.  The existing plugins are in config
