@@ -1,10 +1,12 @@
-Beaker supports many languages and has a plugin API so you can add your own.  This page documents how to do that, [the API spec](https://github.com/twosigma/beaker-notebook/wiki/Eval-plugin-spec) has related information.  The current procedure and API have serious weaknesses and we plan on making major changes for version 2.0, though some problems can be fixed before then.
+Beaker supports many languages and has a plugin API so you can add your own.     The current procedure and API have serious weaknesses and we plan on making major changes for version 2.0, though some problems can be fixed before then.
 
 The main requirement is that you are able to wrap an HTTP server around your language, so that Beaker can send code to it for evaluation.
 
 For example the [F# plugin](https://github.com/BayardRock/FsBeaker) was implemented by a 3rd party and is distributed independently of Beaker.
 
 This guide does not assume you are able to compile Beaker, you just need a working downloaded application.  You will probably need to compile/develop in your own language.  You do need to edit and add files to Beaker though.  On Linux and Windows, Beaker is distributed as a zip file, and so its contents are easily accessible.  On Mac, if you have copied it to your /Applications folder, then you can access the contents at `/Applications/Beaker.app/Contents/Resources/dist`
+
+If you can compile Beaker, then [this guide](https://github.com/twosigma/beaker-notebook/wiki/Importing-Plugins-form-IPython) is good for IPython-style backends.  [The API spec](https://github.com/twosigma/beaker-notebook/wiki/Eval-plugin-spec) has related information, but is just a start.
 
 ### Copy an Existing Plugin
 
