@@ -19,7 +19,7 @@ Install JDK 7 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
 ###Gradle, NPM, and Nginx
 
     brew install gradle npm
-    brew install nginx --with-debug
+    brew install --build-bottle nginx --with-debug
 
     > Ensure you have `nginx` version 1.6.2 or later.
 ##Clone this repo
