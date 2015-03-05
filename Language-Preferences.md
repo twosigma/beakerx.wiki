@@ -7,3 +7,5 @@ The basic format of the file and an example.
 What values to put in there.
 
 How to handle Python3 and virtualenvs.
+
+How to see log error output on Mac, which can help resolve this kind of problem.
