@@ -16,7 +16,7 @@ The main thing you can set for each language is a folder where the language's im
       "allow-anonymous-usage-tracking" : true
     }
 
-The file is in JSON format.  Each language has a subsection of the `languages` section, and the `path` field has a string value which is the directory where the binaries implementing that language should be found.
+The file is in [JSON](http://json.org/) format.  Each language has a subsection of the `languages` section, and the `path` field has a string value which is the directory where the binaries implementing that language should be found.
 
 In addition to the path, you can also set command-line options to be passed to the backend.  This is useful for JVM-based languages to control the size of the heap.  For example, to give Groovy a heap of 8GB, use the following:
 
@@ -24,7 +24,12 @@ In addition to the path, you can also set command-line options to be passed to t
       "options" : "-Xmx8g"
     }
 
-These options are appended to any you give on Beaker's command-line with the `--plugin-option` option.
+These options are appended to any you give on Beaker's command-line with the `--plugin-option` option.  To give more than one option, just use a list:
+
+    "Scala" : {
+      "options" : ["-Xmx8g", "-Xss25m"]
+    }
+
 
 How to handle Python3 and virtualenvs.
 
