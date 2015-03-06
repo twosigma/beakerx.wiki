@@ -5,10 +5,10 @@ The main thing you can set for each language is a folder where the language's im
     {
       "languages" : {
         "IPython" : {
-          "path" : "/Users/scottdraves/anaconda/bin"
+          "path" : "/Users/beaker/anaconda/bin"
         },
         "Python3" : {
-          "path" : "/Users/scottdraves/anaconda/envs/py3k/bin"
+          "path" : "/Users/beaker/anaconda/envs/py3k/bin"
         }
       },
       "pref-format" : "1",
