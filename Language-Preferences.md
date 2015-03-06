@@ -1,4 +1,6 @@
-Users can configure the backends that implement its various languages by editing the `beaker.pref.json` file located in `~/.beaker/v1/config`.   You should only edit this file while Beaker is not running.
+Some of the languages that Beaker supports, like Groovy and Scala, are included in the application and should work right out of the box.  But others, such as Python and R, need to be downloaded and installed separately.  If you get them by following the instructions on our [Getting Started](http://beakernotebook.com/getting-started) page, then they should just work.  But if you install them differently, or you already have your own version, then you might need to tell Beaker where to find it.  That's done by editing your `beaker.pref.json` file as explained below.
+
+The prefs file is located in `~/.beaker/v1/config`.   You should only edit this file while Beaker is not running.
 
 The main thing you can set for each language is a folder where the language's implementation binaries are found.  Here is an example prefs file:
 
