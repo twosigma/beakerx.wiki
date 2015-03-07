@@ -37,3 +37,7 @@ These options are appended to any you give on Beaker's command-line with the `--
 If you have a Python virtualenv and you are not sure what path corresponds to it, then in a terminal activate that virtualenv and then say `which ipython` to print out the path, remove the trailing `/ipython` and enter the rest of the path into the preferences file.
 
 If you are having trouble getting Beaker to find a language on the Mac, then you can use the Console application and search for "Beaker" to see log output that may include an error with a clue.
+
+### Other Preferences
+
+You can do a lot of other things with your [preferences configuration](https://github.com/twosigma/beaker-notebook/wiki/Configuration-and-Preference), like adding menu items and other plugins.
