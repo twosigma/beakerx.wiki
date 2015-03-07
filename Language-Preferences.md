@@ -2,9 +2,9 @@ Some of the languages that Beaker supports, like Groovy and Scala, are included 
 
 But if you install one of them differently, or you already have your own version, then you might need to tell Beaker where to find it.  That's done by editing the preferences file as explained below.  If you have multiple versions of Python (sometimes known as "virtualenvs") then you will also need to use this file so Beaker knows which one to use for its Python languages.
 
-The preferences file is located in `~/.beaker/v1/config/beaker.pref.json` (the leading tilde means your home directory).   You should only edit this file while Beaker is not running.
+The preferences file is located in `~/.beaker/v1/config/beaker.pref.json` (the leading tilde means your home directory).  You should only edit this file while Beaker is not running.
 
-The main thing you can set for each language is a folder where the language's implementation binaries are found.  Here is an example prefs file:
+The main thing you can set for each language is a folder where the language's implementation binaries are found.  Here is an example file:
 
     {
       "languages" : {
@@ -20,7 +20,7 @@ The main thing you can set for each language is a folder where the language's im
       "allow-anonymous-usage-tracking" : true
     }
 
-The file is in [JSON](http://json.org/) format.  Each language has a subsection of the `languages` section, and the `path` field has a string value which is the directory where the binaries implementing that language should be found.
+The file is in [JSON](http://json.org/) format.  Each language has a subsection of the `languages` section, and the `path` field has a string value which is the directory where the binaries implementing that language should be found.  This example tells Beaker that IPython is found in `/Users/beaker/anaconda/bin`, and Python3 is in `/Users/beaker/anaconda/envs/py3k/bin`.
 
 In addition to the path, you can also set command-line options to be passed to the backend.  This is useful for JVM-based languages to control the size of the heap.  For example, to give Groovy a heap of 8GB, use the following:
 
