@@ -1,4 +1,4 @@
-Some of the languages that Beaker supports, like Groovy and Scala, are included in the application and should work right out of the box.  But others, such as Python and R, need to be downloaded and installed separately.  If you get them by following the instructions on our [Getting Started](http://beakernotebook.com/getting-started) page, then they should just work.  But if you install them differently, or you already have your own version, then you might need to tell Beaker where to find it.  That's done by editing your `beaker.pref.json` file as explained below.
+Some of the languages that Beaker supports, like Groovy and Scala, are included in the application and should work right out of the box.  But others, such as Python and R, need to be downloaded and installed separately.  If you get them by following the instructions on our [Getting Started](http://beakernotebook.com/getting-started) page, then they should just work.  But if you install one of them differently, or you already have your own version, then you might need to tell Beaker where to find it.  That's done by editing your `beaker.pref.json` file as explained below.  If you have multiple versions of Python (sometimes known as "virtualenvs") then you will also need to use this file so Beaker knows which one to use for its Python languages.
 
 The prefs file is located in `~/.beaker/v1/config`.   You should only edit this file while Beaker is not running.
 
@@ -32,7 +32,6 @@ These options are appended to any you give on Beaker's command-line with the `--
       "options" : ["-Xmx8g", "-Xss25m"]
     }
 
+If you have a Python virtualenv and you are not sure what path corresponds to it, then in a terminal activate that virtualenv and then say "which ipython" to print out the path.
 
-How to handle Python3 and virtualenvs.
-
-How to see log error output on Mac, which can help resolve this kind of problem.
+If you are having trouble getting Beaker to find a language on the Mac, then you can use the Console application and search for "Beaker" to see log output that may include an error with a clue.
