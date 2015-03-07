@@ -20,7 +20,7 @@ The main thing you can set for each language is a folder where the language's im
       "allow-anonymous-usage-tracking" : true
     }
 
-The file is in [JSON](http://json.org/) format.  Each language has a subsection of the `languages` section, and the `path` field has a string value which is the directory where the binaries implementing that language should be found.  This example tells Beaker that IPython is found in `/Users/beaker/anaconda/bin`, and Python3 is in `/Users/beaker/anaconda/envs/py3k/bin`.
+The file is in [JSON](http://json.org/) format (note that comments are not supported).  Each language has a subsection of the `languages` section, and the `path` field has a string value which is the directory where the binaries implementing that language should be found.  This example tells Beaker that IPython is found in `/Users/beaker/anaconda/bin`, and Python3 is in `/Users/beaker/anaconda/envs/py3k/bin`.
 
 In addition to the path, you can also set command-line options to be passed to the backend.  This is useful for JVM-based languages to control the size of the heap.  For example, to give Groovy a heap of 8GB, use the following:
 
