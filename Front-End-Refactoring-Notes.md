@@ -1,8 +1,9 @@
 # Notebook and Session Model
-A Notebook Model (stored in a .bkr file) has two main parts:
+A Notebook Model (stored in a .bkr file) has three main parts:
 
 1. cells and their relationships (including the layout, tag map)
 2. evaluators
+3. the notebook namespace, where the "beaker" object is stored, enabling autotranslation.
       
 When a notebook is loaded, these two parts will be owned and managed by 2 services (managers) respectively:
 
