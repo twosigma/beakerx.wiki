@@ -36,3 +36,7 @@ There are four different kinds of javascript that can be loaded during initializ
 ### How to Add a File
 
 The values in the list are URLs that are loaded by the client.  They can refer to files that are hosted anywhere on the net, or are served from the local filesystem by the Beaker core server.  If you want to add a file you can copy it to the same location as Beaker's native plugins:  `src/main/web/plugin` in the install directory.  The web directory is the root of the server, so a value for "A" above would be "./plugin/menu/file.js" and if you add a new file it would be similar, depending on where in there you put it.
+
+### Language Preferences
+
+You can configure Beaker's language backends with the prefs file with the [language preferences](https://github.com/twosigma/beaker-notebook/wiki/Language-Preferences) section.
