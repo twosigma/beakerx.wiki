@@ -9,7 +9,7 @@ build and run process
 * [Style Guide](https://github.com/twosigma/beaker-notebook/wiki/Style-Guide)
 * [Supporting new IPython kernels](https://github.com/twosigma/beaker-notebook/wiki/Importing-Plugins-form-IPython)
 * [Create an OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Create-an-OutputDisplay)
-* [Front End Architecture](https://github.com/twosigma/beaker-notebook/wiki/Front-End-Refactoring-Notes)
+* [Front End Architecture](https://github.com/twosigma/beaker-notebook/wiki/Front-End-Architecture)
 * [Unit Test OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Unit-Test-OutputDisplay)
 * [Integration Tests](https://github.com/twosigma/beaker-notebook/wiki/Running-the-Integration-tests)
 * [Beaker Configuration and Preference](https://github.com/twosigma/beaker-notebook/wiki/Configuration-and-Preference)
