@@ -55,3 +55,6 @@ Currently very thin
 
 # Rendering
 To be able to easily embed the functionality within application the rendering can be as components. Also the retain ability to change the renderer (I believe this is there in IPython). Also for HTML rendering make it so that it can be used from different web servers.
+
+# Install and Launch
+[Improving the install and launch process](https://github.com/twosigma/beaker-notebook/wiki/Improving-the-install-and-launch-process)
