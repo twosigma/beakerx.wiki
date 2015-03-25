@@ -14,7 +14,8 @@ Auto Translation supports a number of data types. The first are 5 basic types:
 
 1. strings. These use the standard JSON representation. Strings are encoded in utf-8.
 
-1. datetime. This type encodes a date and time, roughly equivalent to Java Date, R POSIXct or Python datetime. Language plugins should translate it to a UNIX timestamp and output the following JSON object: `{ type: 'Date', timestamp: 666 }`
+1. datetime. This type encodes a date and time, roughly equivalent to Java Date, R POSIXct or Python datetime. Language plugins should translate it to a UNIX timestamp and output the following JSON object:
+`{ type: 'Date', timestamp: 666 }`
 
 Auto translation supports also the following advanced data types:
 
