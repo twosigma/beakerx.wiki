@@ -24,6 +24,7 @@ build and run process
 * [Plot JSON Specification](https://github.com/twosigma/beaker-notebook/wiki/Plot-JSON-Specification)
 * [Create a Plot from Different Languages](https://github.com/twosigma/beaker-notebook/wiki/Create-a-Plot-from-Different-Languages)
 * [Analytics](https://github.com/twosigma/beaker-notebook/wiki/Analytics)
+* [AutoTranslation](https://github.com/twosigma/beaker-notebook/wiki/AutoTranslation)
 
 # Functional specs
 * [Options for notebook sharing](https://github.com/twosigma/beaker-notebook/wiki/Options-for-notebook-sharing)
