@@ -23,25 +23,20 @@ Auto translation supports also the following advanced data types:
 
 2. List or array of dictionaries containing only basic types. This (for convenience) is visually rendered as a sort of data frame, but the auto translation support layer ensure that the original type structure is reconstructed in each language specific way. The information is encoded in the following JSON object: `{ type: 'TableDisplay', subtype: 'ListOfMaps', columnNames: [...], types: [...], values: [...] }`. The field `columnNames` contains a vector of `n` strings encoding the names of the columns; the field `types` contains a vector of `n` strings encoding the (basic) types for each column; finally `values` is a `m` by `n` matrix which contains the `m` rows of the data frame. Data points that are not present in the original data structure are represented as `null`.
 
-2. [basictyp]				[...]
+2. List or array of basic types. This is represented as a standard JSON array.
 
-2. [basictyp][basictyp]	{ type: 'TableDisplay', subtype: 'Matrix', columnNames: ['c0','c1',...], types: [...], values: [...] }
+2. Two dimensional list or array (or a matrix in languages that support the type) of basic types. The information is encoded in the following JSON object: `{ type: 'TableDisplay', subtype: 'Matrix', columnNames: ['c0','c1',...], types: [...], values: [...] }`. The field `types` contains a vector of `n` strings encoding the (basic) types for each column; finally `values` is a `m` by `n` matrix which contains the `m` rows of the data frame.
 
-2. [objects][objects]		[...][...]
+2. N-dimensional list or array of any supported type. This is represented using JSON arrays and expanding the individual object using these serialization rules.
 
-2. [obj][obj][obj]..		[...][...][...]...
+2. Dictionary or hash table containing only basic types. This is encoded in the following JSON object: `{ type: 'TableDisplay', subtype: 'Dictionary', columnNames: ['Key','Value'], values: [...] }`, where the field `values` contains a `n` rows `2` column matrix of key and value pairs.
 
-2. dict (basictyp)		{ type: 'TableDisplay', subtype: 'Dictionary', columnNames: ['Key','Value'], values: [...] }
+2. Beaker plots	are represented using the JSON object `{ type: 'Plot', .... }`; supported fields are documented in the XXXX page.
 
-2. Plot					{ type: 'Plot', .... }
+2. Beaker Image	is serialized in the JSON object `{ type: 'ImageIcon', width: WWW, height: HHH, imageData: '...' }` where `width` contains the image width in pixels, `height` contains the image height in pixels and `imageData` contains a string encoded pixel data in PNG format.
 
-2. Image					{ type: 'ImageIcon', .... }
+2. OutputContainer is used to display multiple output from a cell. It is serialized in the JSON object: `{ type: 'OutputContainer', items: [...] }`, where `items` is a JSON array of other objects serialized according to these rules.
 
-2. OutputContainer		{ type: 'OutputContainer', items: [...] }
+2. BeakerCodeCell is returned by the `getCodeCells()` function and represents the data in a specific cell. It is represented by the JSON object:	`{ type: 'BeakerCodeCell', cellId='...', evaluatorId='...', code='...', output=..., tags='...' }`. The field `cellId` is a string containing the cell name; `evaluatorId` is a string containing the name of language plugin for the cell; `code` encodes the actual source code; `tags` is a string containing space separated cell tags; `output` is a JSON object that represents the cell output.
 
-2. BeakerCodeCell			{ type: 'BeakerCodeCell', .... }
-
-2. dict					{ key: val, ... }
-
-2. [dict]					[ { ... }, ... ]
-
+2. Dictionary or hash table containing any data type is encoded in a JSON object where field names are dictionary keys.
