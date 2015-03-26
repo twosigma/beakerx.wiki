@@ -31,7 +31,7 @@ Auto translation supports also the following advanced data types:
 
 2. Dictionary or hash table containing only basic types. This is encoded in the following JSON object: `{ type: 'TableDisplay', subtype: 'Dictionary', columnNames: ['Key','Value'], values: [...] }`, where the field `values` contains a `n` rows `2` column matrix of key and value pairs.
 
-2. Beaker plots	are represented using the JSON object `{ type: 'Plot', .... }`; supported fields are documented in the XXXX page.
+2. Beaker plots	are represented using the JSON object `{ type: 'Plot', .... }`; supported fields are documented in the [Plot JSON Specification](Plot-JSON-Specification) page.
 
 2. Beaker Image	is serialized in the JSON object `{ type: 'ImageIcon', width: WWW, height: HHH, imageData: '...' }` where `width` contains the image width in pixels, `height` contains the image height in pixels and `imageData` contains a string encoded pixel data in PNG format.
 
