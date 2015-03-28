@@ -1,7 +1,7 @@
 The configuration beaker uses comes from 2 places:
 
 1. [beaker.conf.json](https://github.com/twosigma/beaker-notebook/blob/master/core/config/beaker.conf.json) in the install directory.
-2. a beaker.pref.json file in the `~/.beaker/v1/conf` directory.
+2. a beaker.pref.json file in the `~/.beaker/v1/config` directory.
 
 At run time, when beaker server starts, configuration will be generated from both. The settings in `beaker.conf.json` will be treated as the default, and what come out of `beaker.pref.json` will override the default. 
 
