@@ -1,4 +1,4 @@
-Beaker language plugin exchange data using a JSON format. Code cells can 'pass' data to another cell using two mechanisms:
+Beaker language plugins exchange data using a JSON format. Code cells can 'pass' data to another cell using two mechanisms:
 
 1. Return a value. When the cell evaluation is triggered by the use of `evaluate()` or `evaluateCode()` its return value becomes available to the cell that started it.
 
