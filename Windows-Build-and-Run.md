@@ -24,6 +24,8 @@ This has been tested only on Windows 8 so far:
 
 9) npm install -g bower
 
+9.5) unzip launcher/windows/python.zip and copy (not move) the results to core directory.
+
 10) build beaker
 
     cd beaker-notebook
