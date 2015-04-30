@@ -1,5 +1,11 @@
-# Getting started
-build and run process
+# User Documentation
+
+* [Language Preferences](https://github.com/twosigma/beaker-notebook/wiki/Language-Preferences)
+* [Configuration and Preference](https://github.com/twosigma/beaker-notebook/wiki/Configuration-and-Preference)
+* [Cygwin Compatibility](https://github.com/twosigma/beaker-notebook/wiki/Cygwin-Compatibility)
+* [Using a Preexisting Python](https://github.com/twosigma/beaker-notebook/wiki/Using-a-Preexisting-Python)
+
+# Developer Build and Run Process
 
 * [Ubuntu](https://github.com/twosigma/beaker-notebook/wiki/Ubuntu-build-and-run)
 * [Mac](https://github.com/twosigma/beaker-notebook/wiki/Mac-build-and-run)
