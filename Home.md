@@ -5,13 +5,14 @@
 * [Cygwin Compatibility](https://github.com/twosigma/beaker-notebook/wiki/Cygwin-Compatibility)
 * [Using a Preexisting Python](https://github.com/twosigma/beaker-notebook/wiki/Using-a-Preexisting-Python)
 
-# Developer Build and Run Process
+# Developers
+## Dependencies, Build, and Run
 
 * [Ubuntu](https://github.com/twosigma/beaker-notebook/wiki/Ubuntu-build-and-run)
 * [Mac](https://github.com/twosigma/beaker-notebook/wiki/Mac-build-and-run)
 * [Windows](https://github.com/twosigma/beaker-notebook/wiki/Windows-build-and-run)
 
-# Dev docs
+## Misc Dev docs
 * [Style Guide](https://github.com/twosigma/beaker-notebook/wiki/Style-Guide)
 * [Adding New Languages](https://github.com/twosigma/beaker-notebook/wiki/How-to-Add-a-Language-to-Beaker)
 * [Create an OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/Create-an-OutputDisplay)
@@ -20,7 +21,7 @@
 * [Integration Tests](https://github.com/twosigma/beaker-notebook/wiki/Running-the-Integration-tests)
 * [Beaker Configuration and Preference](https://github.com/twosigma/beaker-notebook/wiki/Configuration-and-Preference)
 
-# Tech specs
+## Tech specs
 * [Initialization Plugin](https://github.com/twosigma/beaker-notebook/wiki/Initialization-plugin-spec)
 * [Menu Plugin](https://github.com/twosigma/beaker-notebook/wiki/Menu-plugin-spec)
 * [Eval Plugin](https://github.com/twosigma/beaker-notebook/wiki/Eval-plugin-spec)
@@ -32,7 +33,7 @@
 * [Analytics](https://github.com/twosigma/beaker-notebook/wiki/Analytics)
 * [AutoTranslation](https://github.com/twosigma/beaker-notebook/wiki/Auto-Translation)
 
-# Functional specs
+## Functional specs
 * [Options for notebook sharing](https://github.com/twosigma/beaker-notebook/wiki/Options-for-notebook-sharing)
 * [Section Header](https://github.com/twosigma/beaker-notebook/wiki/Section-header-spec)
 
