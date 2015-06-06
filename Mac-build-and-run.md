@@ -60,7 +60,7 @@ Install [R](http://cran.r-project.org/bin/macosx/) (we require v3.0.2 or higher)
     install.packages('RCurl')
     install.packages('RJSONIO')
 
-(Each of these commands has some interactive prompts.  Pick a server and answer "yes" if it asks about installing a personal version or creating a directory.)
+(Each of these commands has some interactive prompts.  Pick a server and answer "yes" if it asks about installing a personal version or creating a directory.)  If it asks about installing a newer version from source, then say "no".
 
 ### Ruby
 
