@@ -27,13 +27,15 @@ use v0.10.x as more recent versions have a problem.
 
 9.5) unzip launcher/windows/python.zip and copy (not move) the results to core directory.
 
-10) build beaker
+10) install [7-zip](http://www.7-zip.org/download.html), make sure you also add it to your `PATH` as `7za`.
+
+11) build beaker
 
     cd beaker-notebook
     gradle build
     gradle installApp
 
-11) run
+12) run
 
     cd core
     beaker.command.bat
