@@ -39,6 +39,3 @@ use v0.10.x as more recent versions have a problem.
 
     cd core
     beaker.command.bat
-
-To build a distribution you'll need the command-line version of 7za: http://www.7-zip.org/download.html
-put the exe in your PATH.
