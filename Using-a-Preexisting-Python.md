@@ -12,4 +12,5 @@ Beaker can also work with Python3 (in fact you can run Python2 and Python3 in th
 pip install ipython[notebook] jinja2 tornado pyzmq pandas pyaml
 ```
 
-You are also likely to need to tell Beaker where to find your Python executables with your [beaker.pref.json](https://github.com/twosigma/beaker-notebook/wiki/Language-Preferences) file.
+If you have more than one python to choose from you are also going
+to need to tell Beaker where to find your Python executables with your [beaker.pref.json](https://github.com/twosigma/beaker-notebook/wiki/Language-Preferences) file.
