@@ -83,4 +83,4 @@ When we want to start a plugin we execute the 'start' command for the platform w
 * --dotBeakerDir path -> directory where .beaker is
 * --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and it represents an inverted dependency tree
 * --extensionModule path -> path to the directory where n extension module is inside .beaker; this option can be present multiple time and it represents an inverted dependency tree
-
+* --param name=value -> this represents a configuration parameter assignment and can be present multiple times
