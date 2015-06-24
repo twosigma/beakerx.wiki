@@ -78,6 +78,7 @@ Each evaluator plugin subdirectory contains a JSON file 'module.json' that descr
 * description
 * link to user documentation
 * name of shell script or other mechanism to verify dependencies
+* name of command to start on the backend 
 * code mirror mode or custom code mirror style file
 * list of support JavaScript (in the same directory)
 * list of requires JavaScript files (in the same directory)
@@ -112,6 +113,8 @@ Each evaluator extension subdirectory contains a JSON file 'module.json' that de
     * parameter type (string, integer, boolean, enum)
     * parameter default value
 
+See [example evaluator extension descriptor](example-evaluator-extension-descriptor).
+
 ### output display subdirectory
 
 Each output display subdirectory contains a JSON file 'module.json' that describes the output display. This contains a top level object that specifies:
@@ -128,6 +131,8 @@ Each output display subdirectory contains a JSON file 'module.json' that describ
     * parameter description
     * parameter type (string, integer, boolean, enum)
     * parameter default value
+
+See [example output display descriptor](example-output-display-descriptor).
 
 ### beaker startup procedure
 
