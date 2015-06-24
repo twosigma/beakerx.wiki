@@ -1,4 +1,4 @@
-# Example JSON descriptor for JVM module
+### Example JSON descriptor for JVM module
 
     {
       plugin-name: 'jvm',
@@ -9,10 +9,11 @@
       dependencies: [],
       description: 'Skeleton for every JVM based evaluator plugin',
       verification: { Mac: 'checkForJava.sh', Linux: 'checkForJava.sh', Win: 'checkForJava.cmd' },
+      support-js: ['jvm.js'],
     }
 
 
-# Example JSON descriptor for Groovy evaluator plugin
+### Example JSON descriptor for Groovy evaluator plugin
 
     {
       plugin-name: 'groovy',
@@ -65,4 +66,21 @@ Verification is done descending the dependency tree. For the above example the c
 
 The verification command should output on the stdin the string 'OK' or an error message.
 
+### JavaScript file loading
+
+According to the above example, the JavaScript files to be loaded (in order) will be:
+
+    ~/.beaker/v2/plugins/evaluators/jvm/jvm.js
+    ~/.beaker/v2/plugins/evaluators/groovy/groovy.js
+
+While the requirejs file list will be empty.
+
+### plugin startup verification
+
+When we want to start a plugin we execute the 'start' command for the platform we are running on. The command line argument provided are:
+* --port num -> port to listen on
+* --installDir path -> directory where beaker is installed
+* --dotBeakerDir path -> directory where .beaker is
+* --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and it represents an inverted dependency tree
+* --extensionModule path -> path to the directory where n extension module is inside .beaker; this option can be present multiple time and it represents an inverted dependency tree
 
