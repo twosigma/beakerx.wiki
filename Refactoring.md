@@ -1,0 +1,56 @@
+# This page describes a proposal for refactoring of language plugins and system initialization
+
+Currently beaker and its language and output display plugins are very entangled. For the next version we want to streamline the architecture and allow easier extensibility of the platform as well as simplify the use of 3rd party plugin.
+
+### beaker package manager
+
+The new beaker will provide a package and versioning manager, accessible from the control panel page. The tool will:
+* inform the user if a new version of beaker is available
+* list currently installed language plugins (and their version)
+* list available language plugins (and their version) and allow for download and install/update
+* list currently installed language plugins extensions (and their version)
+* list available language plugins extensions (and their version) and allow for download and install/update
+* list currently installed output displays (and their version)
+* list available output displays (and their version) and allow for download and install/update
+* access each language plugin option panel and configure its parameters
+* access each language plugin extension option panel and configure its parameters
+* access each loutput display option panel and configure its parameters
+
+After download and install/update a beaker restart is required.
+
+### .beaker directory
+
+We'll use the '.beaker' directory to store all information about the plugins and extensions installed and usable by the user:
+
+    .beaker / v2 /
+                  plugins /
+                            evaluators /
+                                         jvm
+                                         groovy
+                                         R
+                                         ....
+                            outputdisplay /
+                                            ....
+                  extensions /
+                            evaluators /
+                                         jvm
+                                         R
+                                         ....
+
+The 'plugins/evaluator' directory will contain one subdirectory for each supported language. This can be a link to the system installed language plugin that comes with beaker or can be downloaded and extracted automatically by the beaker package manager.
+
+The 'plugins/outputdisplay' subdirectory will contain javascript files loaded at system startup. These can be links to files in the system installed beaker directory or can be downloaded and extracted automatically via the beaker package manager.
+
+The 'plugins/evaluator' directory will contain one subdirectory for each supported language that has extensions. Inside these there are files that are loaded as extensions; these files can be a link to the system installed language plugin extension that comes with beaker or can be downloaded and extracted automatically by the beaker package manager.
+
+### beaker distribution package
+
+We are going to distribute beaker arranged in a similar directory tree as the '.beaker', thus splitting each language plugin and their dependencies in separate directories.
+
+### beaker startup procedure
+
+When beaker is started it will:
+
+1. if '.beaker/v2' does not exist then create it and link all language plugins, extensions and output display distributed with the product
+
+2. if '.beaker/v2' does exist
