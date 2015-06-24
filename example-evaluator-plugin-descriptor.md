@@ -25,7 +25,7 @@
       language icon style:  { bgColor: "#6497A9", fgColor: "#FFFFFF", borderColor: "", shortName: "Gv" },
       description: 'Groovy language evaluator plugin',
       user-documentation: 'http://www.beakernotebook.com/',
-      verification: {},
+      start: { Mac: 'startGroovy.sh', Linux: 'startGroovy.sh', Win: 'startGroovy.cmd' },
       editor: 'groovy',
       support-js: ['groovy.js'],
       requirejs: [],
@@ -45,5 +45,4 @@
         }
       ]
     }
-
 
