@@ -53,4 +53,16 @@ When beaker is started it will:
 
 1. if '.beaker/v2' does not exist then create it and link all language plugins, extensions and output display distributed with the product
 
-2. if '.beaker/v2' does exist
+2. if '.beaker/v2' does exist:
+
+    1. examine each 'plugins/evaluator' and compare its version with the system installed one and eventually update it.
+
+    2. examine each 'plugins/outputdisplay' and compare its version with the system installed one and eventually update it.
+
+    3. examine each 'extensions/evaluators' and compare its version with the system installed one and eventually update it.
+
+    4. look for languages, extensions and output display not linked and add them to the directory structure
+
+3. build a list of all JavaScript files that should be loaded by the browser
+
+4. build a list of all JavaScript files that should be added via require.js (added to the main.js file)
