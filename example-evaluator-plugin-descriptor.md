@@ -53,7 +53,7 @@
 For each plugin we execute the 'verification' command for the platform we are running on. The command line argument provided are:
 * --installDir path -> directory where beaker is installed
 * --dotBeakerDir path -> directory where .beaker is
-* --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and it represents an inverted dependency tree
+* --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
 
 Verification is done descending the dependency tree. For the above example the commands to be executed are:
 
@@ -81,6 +81,6 @@ When we want to start a plugin we execute the 'start' command for the platform w
 * --port num -> port to listen on
 * --installDir path -> directory where beaker is installed
 * --dotBeakerDir path -> directory where .beaker is
-* --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and it represents an inverted dependency tree
-* --extensionModule path -> path to the directory where n extension module is inside .beaker; this option can be present multiple time and it represents an inverted dependency tree
-* --param name=value -> this represents a configuration parameter assignment and can be present multiple times
+* --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
+* --extensionModule path -> path to the directory where n extension module is inside .beaker; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
+* --param name=value -> this represents a configuration parameter assignment and can be present multiple times; this collects all parameters from all dependent modules and extensions and the ordering is a breadth first visit of the dependency tree, with extensions first
