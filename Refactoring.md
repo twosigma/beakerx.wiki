@@ -89,7 +89,7 @@ Each evaluator plugin subdirectory contains a JSON file 'module.json' that descr
     * parameter default value
 * package manager interface ? TBD
 
-See [example evaluator plugin descriptor].
+See [example evaluator plugin descriptor](example-evaluator-plugin-descriptor).
 
 ### evaluator extension subdirectory
 
