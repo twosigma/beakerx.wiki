@@ -72,7 +72,7 @@ Each evaluator plugin subdirectory contains a JSON file 'module.json' that descr
 * release date
 * platform (one or more of Mac, Win, Linux)
 * type - this can be 'evaluator' or 'skeleton', with the latter specifies something that does not implement a language but rather is used as a dependency by other plugins.
-* dependencies - list of other plugin names (and optional minimum version)
+* dependencies - list of other plugin names (and optional minimum version); one special dependency is 'beaker' which is used to specify a minimum beaker version
 * language name
 * language icon style - this includes colors, short name, etc.
 * description
@@ -138,7 +138,10 @@ See [example output display descriptor](example-output-display-descriptor).
 
 When beaker is started it will:
 
-1. if '.beaker/v2' does not exist then create it and link all language plugins, extensions and output display distributed with the product
+1. if '.beaker/v2' does not exist:
+    1. create it
+
+    2. link all language plugins, extensions and output display distributed with the product
 
 2. if '.beaker/v2' does exist:
 
@@ -153,3 +156,14 @@ When beaker is started it will:
 3. build a list of all JavaScript files that should be loaded by the browser, this includes output displays, language plugin support files, code mirror style files, etc.
 
 4. build a list of all JavaScript files that should be added via require.js (added to the main.js file)
+
+### beaker update server
+
+The update server is responsible for storing and delivering the evaluator plugin and any other data. It exposes the following REST entry points:
+* GET /plugins/evaluators  -> returns a list of available evaluator plugins (returns the module.json for each one)
+* GET /plugins/evaluators/name -> returns a zip file containing the specified plugin
+* GET /plugins/outputdisplay  -> returns a list of available output display (returns the module.json for each one)
+* GET /plugins/outputdisplay/name -> returns a zip file containing the specified output display
+* GET /extensions/evaluators  -> returns a list of available evaluator plugin extensions (returns the module.json for each one)
+* GET /extensions/evaluators/name -> returns a zip file containing the specified evaluator  plugin extensions
+
