@@ -66,6 +66,7 @@ We are going to distribute beaker arranged in a similar directory tree as the '.
 
 ### evaluator plugin subdirectory
 
+Evaluator plugins are used to provide a programming language implementation (or provide common support for a class of programming languages, such as JVM based, which will then be implemented in a specific evaluator plugin).
 Each evaluator plugin subdirectory contains a JSON file 'module.json' that describes the plugin. This contains a top level object that specifies:
 * plugin (internal) name
 * version
@@ -94,6 +95,7 @@ See [example evaluator plugin descriptor](example-evaluator-plugin-descriptor).
 
 ### evaluator extension subdirectory
 
+Evaluator extensions are used to provide further functionalities for a language plugin, for example to add datatypes, external libraries and/or auto translation for specific data types.
 Each evaluator extension subdirectory contains a JSON file 'module.json' that describes the extension. This contains a top level object that specifies:
 * extension (internal) name
 * version
@@ -106,7 +108,7 @@ Each evaluator extension subdirectory contains a JSON file 'module.json' that de
 * link to user documentation
 * list of support JavaScript (in the same directory)
 * list of requires JavaScript files (in the same directory)
-* list of language specific files to provide to initialization function (in the same directory)
+* list of language specific files to execute at initialization time (in the same directory)
 * list of configuration parameters, each is an object with:
     * parameter name
     * parameter description
@@ -117,9 +119,11 @@ See [example evaluator extension descriptor](example-evaluator-extension-descrip
 
 ### output display subdirectory
 
+Output display are used to provide advanced visualization.
 Each output display subdirectory contains a JSON file 'module.json' that describes the output display. This contains a top level object that specifies:
 * output display (internal) name
 * version
+* supported datatype type
 * platform (one or more of Mac, Win, Linux)
 * release date
 * description
@@ -166,4 +170,3 @@ The update server is responsible for storing and delivering the evaluator plugin
 * GET /plugins/outputdisplay/name -> returns a zip file containing the specified output display
 * GET /extensions/evaluators  -> returns a list of available evaluator plugin extensions (returns the module.json for each one)
 * GET /extensions/evaluators/name -> returns a zip file containing the specified evaluator  plugin extensions
-
