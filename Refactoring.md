@@ -66,10 +66,11 @@ We are going to distribute beaker arranged in a similar directory tree as the '.
 
 ### evaluator plugin subdirectory
 
-Each evaluator plugin subdirectory contains a JSON file that describes the plugin. This contains a top level object that specifies:
+Each evaluator plugin subdirectory contains a JSON file 'module.json' that describes the plugin. This contains a top level object that specifies:
 * plugin (internal) name
 * version
 * release date
+* platform (one or more of Mac, Win, Linux)
 * type - this can be 'evaluator' or 'skeleton', with the latter specifies something that does not implement a language but rather is used as a dependency by other plugins.
 * dependencies - list of other plugin names (and optional minimum version)
 * language name
@@ -90,9 +91,10 @@ Each evaluator plugin subdirectory contains a JSON file that describes the plugi
 
 ### evaluator extension subdirectory
 
-Each evaluator extension subdirectory contains a JSON file that describes the extension. This contains a top level object that specifies:
+Each evaluator extension subdirectory contains a JSON file 'module.json' that describes the extension. This contains a top level object that specifies:
 * extension (internal) name
 * version
+* platform (one or more of Mac, Win, Linux)
 * plugin (internal) name (for which it is intended)
 * plugin  version (for which it is intended)
 * release date
@@ -102,6 +104,23 @@ Each evaluator extension subdirectory contains a JSON file that describes the ex
 * list of support JavaScript (in the same directory)
 * list of requires JavaScript files (in the same directory)
 * list of language specific files to provide to initialization function (in the same directory)
+* list of configuration parameters, each is an object with:
+    * parameter name
+    * parameter description
+    * parameter type (string, integer, boolean, enum)
+    * parameter default value
+
+### output display subdirectory
+
+Each output display subdirectory contains a JSON file 'module.json' that describes the output display. This contains a top level object that specifies:
+* output display (internal) name
+* version
+* platform (one or more of Mac, Win, Linux)
+* release date
+* description
+* link to user documentation
+* list of support JavaScript (in the same directory)
+* list of requires JavaScript files (in the same directory)
 * list of configuration parameters, each is an object with:
     * parameter name
     * parameter description
@@ -127,4 +146,3 @@ When beaker is started it will:
 3. build a list of all JavaScript files that should be loaded by the browser, this includes output displays, language plugin support files, code mirror style files, etc.
 
 4. build a list of all JavaScript files that should be added via require.js (added to the main.js file)
-
