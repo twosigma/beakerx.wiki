@@ -32,6 +32,7 @@
 * [Create a Plot from Different Languages](https://github.com/twosigma/beaker-notebook/wiki/Create-a-Plot-from-Different-Languages)
 * [Analytics](https://github.com/twosigma/beaker-notebook/wiki/Analytics)
 * [AutoTranslation](https://github.com/twosigma/beaker-notebook/wiki/Auto-Translation)
+* [Refactoring for extensibility](https://github.com/twosigma/beaker-notebook/wiki/Refactoring)
 
 ## Functional specs
 * [Options for notebook sharing](https://github.com/twosigma/beaker-notebook/wiki/Options-for-notebook-sharing)
