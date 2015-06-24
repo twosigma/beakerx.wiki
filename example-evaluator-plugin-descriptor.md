@@ -56,8 +56,13 @@ For each plugin we execute the 'verification' command for the platform we are ru
 
 Verification is done descending the dependency tree. For the above example the commands to be executed are:
 
-    ~/.beaker/v2/plugins/evaluators/jvm/checkForJava.sh --installDir /opt/beaker --dotBeakerDir ~/.beaker/v2/
+    ~/.beaker/v2/plugins/evaluators/jvm/checkForJava.sh \
+        --installDir /opt/beaker --dotBeakerDir ~/.beaker/v2/
     
-    ~/.beaker/v2/plugins/evaluators/groovy/checkForGroovy.sh --installDir /opt/beaker --dotBeakerDir ~/.beaker/v2/ --parentModule ~/.beaker/v2/plugins/evaluators/jvm/
+    ~/.beaker/v2/plugins/evaluators/groovy/checkForGroovy.sh \
+        --installDir /opt/beaker --dotBeakerDir ~/.beaker/v2/ \
+        --parentModule ~/.beaker/v2/plugins/evaluators/jvm/
+
+The verification command should output on the stdin the string 'OK' or an error message.
 
 
