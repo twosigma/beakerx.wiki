@@ -19,12 +19,13 @@
       version: '1.0',
       release-date: '20150624',
       platform:  ['Mac', 'Win', 'Linux'],
-      type: 'plugin',
+      type: 'evaluator',
       dependencies: ['jvm@1.0'],
       language-name: 'Groovy',
       language icon style:  { bgColor: "#6497A9", fgColor: "#FFFFFF", borderColor: "", shortName: "Gv" },
       description: 'Groovy language evaluator plugin',
       user-documentation: 'http://www.beakernotebook.com/',
+      verification: { Mac: 'checkForGroovy.sh', Linux: 'checkForGroovy.sh', Win: 'checkForGroovy.cmd' },
       start: { Mac: 'startGroovy.sh', Linux: 'startGroovy.sh', Win: 'startGroovy.cmd' },
       editor: 'groovy',
       support-js: ['groovy.js'],
@@ -45,4 +46,18 @@
         }
       ]
     }
+
+### dependency verification
+
+For each plugin we execute the 'verification' command for the platform we are running on. The command line argument provided are:
+* --installDir path -> directory where beaker is installed
+* --dotBeakerDir path -> directory where .beaker is
+* --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and it represents an inverted dependency tree
+
+Verification is done descending the dependency tree. For the above example the commands to be executed are:
+
+    ~/.beaker/v2/plugins/evaluators/jvm/checkForJava.sh --installDir /opt/beaker --dotBeakerDir ~/.beaker/v2/
+    
+    ~/.beaker/v2/plugins/evaluators/groovy/checkForGroovy.sh --installDir /opt/beaker --dotBeakerDir ~/.beaker/v2/ --parentModule ~/.beaker/v2/plugins/evaluators/jvm/
+
 
