@@ -9,9 +9,7 @@
      release-date: '20150624',
      dependencies: [],
      description: 'Provides serialization support for Apache Spark Config',
-     js-init: [ 'addSerializer.js' ],
+     init: [ 'sparkConfigExtension.init' ],
     }
 
-and the file 'addSerializer.js' will contains something like:
-
-XXXX
+where 'sparkConfigExtension' is a class defined in a jar file in the (dynamically built) path and 'init' is a static method of the class.
