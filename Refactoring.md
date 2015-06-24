@@ -45,7 +45,68 @@ The 'plugins/evaluator' directory will contain one subdirectory for each support
 
 ### beaker distribution package
 
-We are going to distribute beaker arranged in a similar directory tree as the '.beaker', thus splitting each language plugin and their dependencies in separate directories.
+We are going to distribute beaker arranged in a similar directory tree as the '.beaker', thus splitting each evaluator plugin and their dependencies in separate directories.
+
+    path_to_beaker /
+                   base/
+                   plugins /
+                           evaluators /
+                                      jvm
+                                      groovy
+                                      R
+                                      ....
+                           outputdisplay /
+                                         ....
+                   extensions /
+                              evaluators /
+                                         jvm
+                                         R
+                                         ....
+
+
+### evaluator plugin subdirectory
+
+Each evaluator plugin subdirectory contains a JSON file that describes the plugin. This contains a top level object that specifies:
+* plugin (internal) name
+* version
+* release date
+* type - this can be 'evaluator' or 'skeleton', with the latter specifies something that does not implement a language but rather is used as a dependency by other plugins.
+* dependencies - list of other plugin names (and optional minimum version)
+* language name
+* language icon style - this includes colors, short name, etc.
+* description
+* link to user documentation
+* name of shell script or other mechanism to verify dependencies
+* code mirror mode or custom code mirror style file
+* list of support JavaScript (in the same directory)
+* list of requires JavaScript files (in the same directory)
+* list of language specific files to provide to initialization function (in the same directory)
+* list of configuration parameters, each is an object with:
+    * parameter name
+    * parameter description
+    * parameter type (string, integer, boolean, enum)
+    * parameter default value
+* package manager interface ? TBD
+
+### evaluator extension subdirectory
+
+Each evaluator extension subdirectory contains a JSON file that describes the extension. This contains a top level object that specifies:
+* extension (internal) name
+* version
+* plugin (internal) name (for which it is intended)
+* plugin  version (for which it is intended)
+* release date
+* dependencies - list of other extension names (and optional minimum version)
+* description
+* link to user documentation
+* list of support JavaScript (in the same directory)
+* list of requires JavaScript files (in the same directory)
+* list of language specific files to provide to initialization function (in the same directory)
+* list of configuration parameters, each is an object with:
+    * parameter name
+    * parameter description
+    * parameter type (string, integer, boolean, enum)
+    * parameter default value
 
 ### beaker startup procedure
 
@@ -63,6 +124,7 @@ When beaker is started it will:
 
     4. look for languages, extensions and output display not linked and add them to the directory structure
 
-3. build a list of all JavaScript files that should be loaded by the browser
+3. build a list of all JavaScript files that should be loaded by the browser, this includes output displays, language plugin support files, code mirror style files, etc.
 
 4. build a list of all JavaScript files that should be added via require.js (added to the main.js file)
+
