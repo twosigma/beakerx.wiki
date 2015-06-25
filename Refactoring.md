@@ -72,32 +72,39 @@ We are going to distribute beaker arranged in a similar directory tree as the `.
 ### Evaluator plugin subdirectory
 
 Evaluator plugins are used to provide a programming language implementation (or provide common support for a class of programming languages, such as JVM based, which will then be implemented in a specific evaluator plugin).
-Each evaluator plugin subdirectory contains a JSON file 'module.json' that describes the plugin. This contains a top level object that specifies:
-* plugin (internal) name
-* version
-* release date
-* author
-* licence
-* platform (one or more of Mac, Win, Linux)
-* type - this can be 'evaluator' or 'skeleton', with the latter specifies something that does not implement a language but rather is used as a dependency by other plugins.
-* minimum supported beaker version
-* dependencies - list of other plugin names (and optional `@` followed by minimum version)
-* language name
-* language icon style - this includes colors, short name, etc.
-* plugin description
-* link to user documentation
-* name of shell script or other mechanism to verify dependencies
-* name of command to start on the backend 
-* code mirror mode or custom code mirror style file
-* list of support JavaScript (relative path)
-* list of require.js JavaScript files (relative path)
-* list of language specific files to provide to initialization function (relative path)
-* list of configuration parameters, each is an object with:
-    * parameter name
-    * parameter description
-    * parameter type (string, integer, boolean, enum)
-    * parameter default value
+Each evaluator plugin subdirectory contains a JSON file `module.json` that describes the plugin. This contains a top level object that specifies:
+* `plugin-name` a unique identifier for the plugin
+* `version` a string denoting the version in dotted format (only digits)
+* `release-date` in "YYYYMMDD" format
+* `author` the name and contact of the author (e.g. "TwoSigma - davide.pasetto@twosigma.com")
+* `licence` a text representation of distribution license (e.g. "GPL" or "BSD")
+* `platform` a JSON array containing one or more of `Mac`, `Win` and/or `Linux`
+* `type` either `evaluator` or `skeleton`; the latter specifies something that does not implement a language but rather is used as a dependency by other evaluators
+* `beaker-version` minimum supported beaker version
+* `dependencies` a JSON array of other plugin names (and optional `@` followed by a minimum version)
+* `language-name` user visible language name
+* `language-style` a JSON object containing:
+    * `bgColor`
+    * `fgColor`
+    * `borderColor`
+    * `shortName`
+* `description` to be shown to the user by the download manager
+* `user-documentation` is a link to user documentation
+* `verification` is an object that provides the name of shell script or other mechanism to verify dependencies for each supported platform
+* `start` is an object that provides the name of shell script or other mechanism to start the backend for each supported platform
+* `editor` a string that represents a code mirror mode
+* `editor-file` name of a custom code mirror style file to load (relative path)
+* `support-js` JSON array of support JavaScript (relative path)
+* `require-js` JSON array JavaScript files to add to require.js configuration (relative path)
+* `init-files` JSON array of language specific files that should be evaluated to initialize a new evaluator shell (relative path)
+* `configuration` JSON array of configuration parameters, each is an object with:
+    * `name`
+    * `description`
+    * `type` that can be `string`, `integer`, `boolean`, `enum`, `memory-size`
+    * `default`
 * package manager interface ? TBD
+
+The JSON object can contain other custom parameters.
 
 See [example evaluator plugin descriptor](example-evaluator-plugin-descriptor).
 
