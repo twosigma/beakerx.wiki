@@ -3,13 +3,14 @@
     {
       plugin-name: 'jvm',
       version: '1.0',
+      author: 'Davide Pasetto'
       release-date:  '20150624',
       platform:  ['Mac', 'Win', 'Linux'],
       type: 'skeleton',
       dependencies: [ 'beaker@2.0' ],
       description: 'Skeleton for every JVM based evaluator plugin',
       verification: { Mac: 'checkForJava.sh', Linux: 'checkForJava.sh', Win: 'checkForJava.cmd' },
-      support-js: ['jvm.js'],
+      support-js: ['jvm.js']
     }
 
 
@@ -18,6 +19,7 @@
     {
       plugin-name: 'groovy',
       version: '1.0',
+      author: 'Davide Pasetto'
       release-date: '20150624',
       platform:  ['Mac', 'Win', 'Linux'],
       type: 'evaluator',
@@ -51,36 +53,39 @@
 ### dependency verification
 
 For each plugin we execute the 'verification' command for the platform we are running on. The command line argument provided are:
-* --installDir path -> directory where beaker is installed
-* --dotBeakerDir path -> directory where .beaker is
-* --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
+* `--installDir path` directory where beaker is installed
+* `--dotBeakerDir path` directory where `.beaker` is
+* `--moduleDir path` directory where this module is located
+* `--parentModule path` path to the directory where a parent module is inside `.beaker`; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
 
 Verification is done descending the dependency tree. For the above example the commands to be executed are:
 
-    ~/.beaker/v2/plugins/evaluators/jvm/checkForJava.sh \
-        --installDir /opt/beaker --dotBeakerDir ~/.beaker/v2/
+    ~/.beaker/v2/plugins/evaluators/jvm-1.0/checkForJava.sh    \
+        --moduleDir ~/.beaker/v2/plugins/evaluators/jvm-1.0/   \
+        --installDir /opt/beaker/ --dotBeakerDir ~/.beaker/v2/
     
-    ~/.beaker/v2/plugins/evaluators/groovy/checkForGroovy.sh \
-        --installDir /opt/beaker --dotBeakerDir ~/.beaker/v2/ \
-        --parentModule ~/.beaker/v2/plugins/evaluators/jvm/
+    ~/.beaker/v2/plugins/evaluators/groovy/checkForGroovy.sh      \
+        --moduleDir ~/.beaker/v2/plugins/evaluators/groovy-1.0/   \
+        --installDir /opt/beaker/ --dotBeakerDir ~/.beaker/v2/    \
+        --parentModule ~/.beaker/v2/plugins/evaluators/jvm-1.0/
 
-The verification command should output on the stdin the string 'OK' or an error message.
+The verification command should output on the stdin the string `OK` or an error message string that is displayed to the user.
 
 ### JavaScript file loading
 
 According to the above example, the JavaScript files to be loaded (in order) will be:
 
-    ~/.beaker/v2/plugins/evaluators/jvm/jvm.js
-    ~/.beaker/v2/plugins/evaluators/groovy/groovy.js
+    ~/.beaker/v2/plugins/evaluators/jvm-1.0/jvm.js
+    ~/.beaker/v2/plugins/evaluators/groovy-1.0/groovy.js
 
 While the requirejs file list will be empty.
 
-### plugin startup verification
+### plugin startup
 
 When we want to start a plugin we execute the 'start' command for the platform we are running on. The command line argument provided are:
-* --port num -> port to listen on
-* --installDir path -> directory where beaker is installed
-* --dotBeakerDir path -> directory where .beaker is
-* --parentModule path -> path to the directory where a parent module is inside .beaker; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
-* --extensionModule path -> path to the directory where n extension module is inside .beaker; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
-* --param name=value -> this represents a configuration parameter assignment and can be present multiple times; this collects all parameters from all dependent modules and extensions and the ordering is a breadth first visit of the dependency tree, with extensions first
+* `--port num` port to listen on
+* `--installDir path` directory where beaker is installed
+* `--dotBeakerDir path` directory where `.beaker` is
+* `--parentModule path` path to the directory where a parent module is inside .beaker; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
+* `--extensionModule path` path to the directory where n extension module is inside .beaker; this option can be present multiple time and the ordering is a breadth first visit of the dependency tree
+* `--param name=value` this represents a configuration parameter assignment and can be present multiple times; this collects all parameters from all dependent modules and extensions and the ordering is a breadth first visit of the dependency tree, with extensions first
