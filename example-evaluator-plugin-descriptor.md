@@ -10,7 +10,8 @@
       dependencies: [ 'beaker@2.0' ],
       description: 'Skeleton for every JVM based evaluator plugin',
       verification: { Mac: 'checkForJava.sh', Linux: 'checkForJava.sh', Win: 'checkForJava.cmd' },
-      support-js: ['jvm.js']
+      support-js: ['jvm.js'],
+      classpath: ['lib/jvm.jar']
     }
 
 
@@ -47,7 +48,8 @@
           type: 'string',
           default: '4G'
         }
-      ]
+      ],
+      classpath: ['lib/groovy.jar']
     }
 
 ### dependency verification
