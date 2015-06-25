@@ -33,7 +33,7 @@
       start: { Mac: 'startGroovy.sh', Linux: 'startGroovy.sh', Win: 'startGroovy.cmd' },
       editor: 'groovy',
       support-js: ['groovy.js'],
-      requirejs: [],
+      require-js: [],
       init-files: [],
       config: [
         {
