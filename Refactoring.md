@@ -112,25 +112,26 @@ See [example evaluator plugin descriptor](example-evaluator-plugin-descriptor).
 
 Evaluator extensions are used to provide further functionalities for a language plugin, for example to add datatypes, external libraries and/or auto translation for specific data types.
 Each evaluator extension subdirectory contains a JSON file 'module.json' that describes the extension. This contains a top level object that specifies:
-* extension (internal) name
-* version
-* release date
-* author
-* licence
-* platform (one or more of Mac, Win, Linux)
-* plugin name (for which it is intended)
-* plugin minimum version (for which it is intended)
-* dependencies - list of other extension or plugin names (and optional `@` followed by minimum version)
-* description
-* link to user documentation
-* list of support JavaScript (relative path)
-* list of require.js JavaScript files (relative path)
-* list of language specific files to execute at initialization time (relative path)
-* list of configuration parameters, each is an object with:
-    * parameter name
-    * parameter description
-    * parameter type (string, integer, boolean, enum)
-    * parameter default value
+* `extension-name` an unique identifier for the extension
+* `version` a string denoting the version in dotted format (only digits)
+* `release-date` in "YYYYMMDD" format
+* `author` the name and contact of the author (e.g. "TwoSigma - davide.pasetto@twosigma.com")
+* `licence` a text representation of distribution license (e.g. "GPL" or "BSD")
+* `platform` a JSON array containing one or more of `Mac`, `Win` and/or `Linux`
+* `plugin-name` evaluator plugin name for which it is intended
+* `plugin-version` minimum supported version of the evaluator plugin for which it is intended
+* `dependencies` a JSON array of other evaluator plugin or extension names (and optional `@` followed by a minimum version)
+* `description` to be shown to the user by the download manager
+* `user-documentation` is a link to user documentation
+* `verification` is an object that provides the name of shell script or other mechanism to verify dependencies for each supported platform
+* `support-js` JSON array of support JavaScript (relative path)
+* `require-js` JSON array JavaScript files to add to require.js configuration (relative path)
+* `init-files` JSON array of language specific files that should be evaluated to initialize a new evaluator shell (relative path)
+* `configuration` JSON array of configuration parameters, each is an object with:
+    * `name`
+    * `description`
+    * `type` that can be `string`, `integer`, `boolean`, `enum`, `memory-size`
+    * `default`
 
 See [example evaluator extension descriptor](example-evaluator-extension-descriptor).
 
