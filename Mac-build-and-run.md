@@ -21,7 +21,7 @@ Install JDK 8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
     brew install gradle npm
     brew install --build-bottle nginx --with-debug
 
-Ensure you have `nginx` version 1.6.2 or later, and node v0.12.
+Ensure you have `nginx` version 1.6.2, gradle 2.4, and node v0.12.
 
 ##Clone this repo
 
