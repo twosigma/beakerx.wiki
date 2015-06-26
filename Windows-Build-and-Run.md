@@ -4,7 +4,7 @@ This has been tested only on Windows 8 so far:
 
 2) install JDK8 (windows 64bit): http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-3) install gradle: http://services.gradle.org/distributions/gradle-1.12-bin.zip (unzip add bin to PATH).
+3) install gradle: https://services.gradle.org/distributions/gradle-2.4-bin.zip (unzip add bin to PATH).
 
 4) install IPython: http://ipython.org/install.html (use 64-bit anaconda with all defaults).  note, however to connect to ipython you need to change the URL from 127.0.0.1:8888 to localhost:8888, the autolauncher isn't working (this might be a result of the VM).
 
