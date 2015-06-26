@@ -2,7 +2,7 @@ This has been tested only on Windows 8 so far:
 
 1) install git: http://git-scm.com/download/win  (all defaults but put in PATH for CMD)
 
-2) install JDK7 (windows 64bit): http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+2) install JDK8 (windows 64bit): http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 3) install gradle: http://services.gradle.org/distributions/gradle-1.12-bin.zip (unzip add bin to PATH).
 
