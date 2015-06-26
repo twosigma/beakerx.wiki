@@ -8,7 +8,7 @@ Launch XCode to complete installation, accept license, et cetera
 
 ###Java
 
-Install JDK 7 from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html).  Even if you have Java already you probably need to do this to get version 7.  On Oracle's page the name of the link you want is "jdk-7u60-macosx-x64.dmg".
+Install JDK 8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).  Even if you have Java already you probably need to do this to get version 8.  On Oracle's page the name of the link you want is "jdk-8u??-macosx-x64.dmg".
 
 ###Homebrew
 
