@@ -4,7 +4,9 @@
 
 Install/update XCode from the [Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835)
 
-Launch XCode to complete installation, accept license, et cetera
+Launch XCode to complete installation, accept license, et cetera.
+
+Install the command-line tools by running `xcode-select --install`.
 
 ###Java
 
