@@ -35,6 +35,10 @@ use v0.12.x as required by some dependencies.
     gradle build
     gradle installApp
 
+If you have a problem like this:
+`MSBUILD : error MSB3428: Could not load the Visual C++ component "VCBuild.exe".`
+or other errors with node.js compilation, try to install MS Visual Studio Express **2013** for Windows Desktop.
+
 12) run
 
     cd core
