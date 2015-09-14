@@ -25,14 +25,13 @@ use v0.12.x as required by some dependencies. You can download it from https://n
 
 9) npm install -g bower
 
-9.5) unzip launcher/windows/python.zip and copy (not move) the results to core directory.
+10) unzip launcher/windows/python.zip and copy (not move) the results to core directory.
 
-10) install the command line version of [7-zip](http://www.7-zip.org/download.html), make sure you also add it to your `PATH` as `7za`.
+12) install the command line version of [7-zip](http://www.7-zip.org/download.html), make sure you also add it to your `PATH` as `7za`.
 
-11) If you work with electron version you need to install
-    a. [UnZip for Windows](http://gnuwin32.sourceforge.net/packages/unzip.htm), make sure you also add it to    your `PATH`.
+12) install [UnZip for Windows](http://gnuwin32.sourceforge.net/packages/unzip.htm), make sure you also add it to  your `PATH`.
 
-11) build beaker
+13) build beaker
 
     cd beaker-notebook
     gradle build
@@ -42,7 +41,7 @@ If you have a problem like this:
 `MSBUILD : error MSB3428: Could not load the Visual C++ component "VCBuild.exe".`
 or other errors with node.js compilation, try to install MS Visual Studio Express **2013** for Windows Desktop. If you install MS Visual Studio Express **2015** for Windows Desktop, then you will have problems
 
-12) run
+14) run
 
     cd core
     beaker.command.bat
