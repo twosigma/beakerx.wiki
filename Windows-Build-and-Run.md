@@ -39,7 +39,7 @@ use v0.12.x as required by some dependencies. You can download it from https://n
 
 If you have a problem like this:
 `MSBUILD : error MSB3428: Could not load the Visual C++ component "VCBuild.exe".`
-or other errors with node.js compilation, try to install MS Visual Studio Express **2013** for Windows Desktop. If you install MS Visual Studio Express **2015** for Windows Desktop, then you will have problems.
+or other errors with node.js compilation, try to install MS Visual Studio Express **2013** for Windows Desktop. At the current moment we do not support MS Visual Studio 2015 for Desktop.
 
 14) run
 
