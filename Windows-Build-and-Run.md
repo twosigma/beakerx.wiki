@@ -27,7 +27,7 @@ use v0.12.x as required by some dependencies. You can download it from https://n
 
 10) unzip launcher/windows/python.zip and copy (not move) the results to core directory.
 
-12) install the command line version of [7-zip](http://www.7-zip.org/download.html), make sure you also add it to your `PATH` as `7za`.
+11) install the command line version of [7-zip](http://www.7-zip.org/download.html), make sure you also add it to your `PATH` as `7za`.
 
 12) install [UnZip for Windows](http://gnuwin32.sourceforge.net/packages/unzip.htm), make sure you also add it to  your `PATH`.
 
