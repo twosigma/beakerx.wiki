@@ -17,7 +17,7 @@ This has been tested only on Windows 8 so far:
     install.packages('RJSONIO')
 
 6) install node: http://nodejs.org/download/ (use the 64 bit msi installer, it modifies PATH itself).
-use v0.12.x as required by some dependencies.
+use v0.12.x as required by some dependencies. You can download it from https://nodejs.org/download/release/v0.12.7/
 
 7) install nginx: http://nginx.org/en/download.html (Mainline nginx/windows), add to PATH)
 
