@@ -20,17 +20,23 @@ This has been tested only on Windows 8 so far:
 
 7) install nginx: http://nginx.org/en/download.html (Mainline nginx/windows), add to PATH)
 
-8) git clone https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
+8) install Ruby: http://rubyinstaller.org/downloads (select "Add Ruby executables to your PATH" checkbox during installation)
 
-9) npm install -g bower
+9) install sass: 
 
-10) unzip launcher/windows/python.zip and copy (not move) the results to core directory.
+    gem install sass
 
-11) install the command line version of [7-zip](http://www.7-zip.org/download.html), make sure you also add it to your `PATH` as `7za`.
+10) git clone https://github.com/twosigma/beaker-notebook.git (do not do this in emacs)
 
-12) install [UnZip for Windows](http://gnuwin32.sourceforge.net/packages/unzip.htm), make sure you also add it to  your `PATH`.
+11) npm install -g bower
 
-13) build beaker
+12) unzip launcher/windows/python.zip and copy (not move) the results to core directory.
+
+13) install the command line version of [7-zip](http://www.7-zip.org/download.html), make sure you also add it to your `PATH` as `7za`.
+
+14) install [UnZip for Windows](http://gnuwin32.sourceforge.net/packages/unzip.htm), make sure you also add it to  your `PATH`.
+
+15) build beaker
 
     cd beaker-notebook
     gradle build
@@ -40,7 +46,7 @@ If you have a problem like this:
 `MSBUILD : error MSB3428: Could not load the Visual C++ component "VCBuild.exe".`
 or other errors with node.js compilation, try to install MS Visual Studio Express **2013** for Windows Desktop. At the current moment we do not support MS Visual Studio 2015 for Desktop.
 
-14) run
+16) run
 
     cd core
     beaker.command.bat
