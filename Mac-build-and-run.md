@@ -18,10 +18,11 @@ Install JDK 8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-###Gradle, NPM, and Nginx
+###Gradle, NPM, Sass, and Nginx
 
     brew install gradle npm
     brew install --build-bottle nginx --with-debug
+    sudo gem install sass
 
 Ensure you have `nginx` version 1.6.2, gradle 2.4, and node v0.12.
 
