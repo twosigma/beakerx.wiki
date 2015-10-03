@@ -1,0 +1,7 @@
+[Electron](http://electron.atom.io/) is a native application framework based on [chromium](https://www.chromium.org/) and [node](https://nodejs.org/en/).  Native access improves the UI and
+allows tighter integration with your operating system.
+
+Pure web application run inside a sandbox in your web browser.  For security reasons they cannot access files, windows, or the keyboard.  Native applications are installed with a regular icon, and get full access to your computer.
+
+There is an experimental release of an Electron version of Beaker now available.
+Please let us know how it works for you (or not).
