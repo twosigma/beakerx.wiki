@@ -1,3 +1,5 @@
+![logo](https://cloud.githubusercontent.com/assets/963093/10261475/b1d4556c-6967-11e5-85ea-5ea291adc2c2.png)
+
 **[Download available](http://beakernotebook.com/downloads)**
 
 [Electron](http://electron.atom.io/) is a native application framework based on [chromium](https://www.chromium.org/) and [node](https://nodejs.org/en/).  Native access improves the UI and
