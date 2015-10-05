@@ -22,6 +22,11 @@ The main thing you can set for each language is a folder where the language's im
 
 The file is in [JSON](http://json.org/) format (note that comments are not supported).  Each language has a subsection of the `languages` section, and the `path` field has a string value which is the directory where the binaries implementing that language should be found.  This example tells Beaker that IPython is found in `/Users/beaker/anaconda/bin`, and Python3 is in `/Users/beaker/anaconda/envs/py3k/bin`.
 
+Note that on Windows, file paths normally contain backslashes (`\`) and since that is a quote character in JSON,
+you need to double them, like this:
+
+    "path" : "C:\\Program Files\\R\\R-3.2.1\\bin\\x64"
+
 Note that this path field is a *folder* that contains a bunch of commands, python and ipython among them.  Usually it ends in "bin".  It would not be a command like "python3" or "ipython".
 
 In addition to the path, you can also set command-line options to be passed to the backend.  This is useful for JVM-based languages to control the size of the heap.  For example, to give Groovy a heap of 8GB, use the following:
