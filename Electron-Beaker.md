@@ -1,4 +1,4 @@
-![logo](https://cloud.githubusercontent.com/assets/963093/10261475/b1d4556c-6967-11e5-85ea-5ea291adc2c2.png)
+![logo](https://cloud.githubusercontent.com/assets/963093/10357443/5d1e7ba0-6d50-11e5-988d-7a0458ac344b.png)
 
 **[Download available](http://beakernotebook.com/downloads)**
 
