@@ -1,0 +1,32 @@
+
+## 2016.01
+
+* More native chart types: category charts (including bar charts), heatmaps, treemaps, histograms.
+* Improved documentation.
+* Performance improvements especially opening large notebooks.
+* Improved autocomplete including showing Javadoc and filling in function/method parameters.
+* Get into Debian.
+
+## 2016.04
+
+* Move notebook model to server, allow disconnected evaluation, improved performance and reliability, and the first step to collaborative editing.
+* JavaScript Object Browser (hierarchical dictionaries).
+* JavaScript Library Support (UI for bower and otherwise cleanly load JS modules).
+* Universal Library Manager (similarly support package managers for all major languages).
+* Native Electron versions at production quality, available in app store(s).
+* copy/paste of cells and multi-level undo.
+* remake dataframe UI.
+
+## 2016.07
+
+* new backend Plugin Loader (allow proper installation of 3rd party languages).
+* one click backend installs (proper distribution of 3rd party languages).
+* new frontned plugin API (connect to more Jupyter languages, properly restart languages).
+* edit text files in addition to notebooks
+* total keyboard navigation
+* client works on tablets
+* optimize autotranslation with shared memory and hdf5.
+
+## 2016.10
+
+* Collaborative realtime editing
