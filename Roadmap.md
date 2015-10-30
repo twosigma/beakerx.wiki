@@ -13,8 +13,8 @@
 * [JavaScript Library Support](https://github.com/twosigma/beaker-notebook/issues/429) (UI for bower and otherwise cleanly load JS modules).
 * [Universal Library Manager](https://github.com/twosigma/beaker-notebook/issues/1350) (similarly support package managers for all major languages).
 * [Native Electron versions](https://github.com/twosigma/beaker-notebook/issues?q=is%3Aopen+is%3Aissue+label%3AElectron) at production quality, available in app store(s).
-* copy/paste of cells and multi-level undo.
-* remake dataframe UI.
+* [copy/paste of cells](https://github.com/twosigma/beaker-notebook/issues/584) and [multi-level undo](https://github.com/twosigma/beaker-notebook/issues/773).
+* remake [dataframe UI](https://github.com/twosigma/beaker-notebook/issues/2836).
 
 ## 2016.07
 
