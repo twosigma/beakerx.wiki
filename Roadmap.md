@@ -9,10 +9,10 @@
 ## 2016.04
 
 * [move notebook model to server](https://github.com/twosigma/beaker-notebook/issues/2835), allow disconnected evaluation, improved performance and reliability.
-* JavaScript Object Browser (hierarchical dictionaries).
-* JavaScript Library Support (UI for bower and otherwise cleanly load JS modules).
-* Universal Library Manager (similarly support package managers for all major languages).
-* Native Electron versions at production quality, available in app store(s).
+* [JavaScript Object Browser](https://github.com/twosigma/beaker-notebook/issues/412) (hierarchical dictionaries).
+* [JavaScript Library Support](https://github.com/twosigma/beaker-notebook/issues/429) (UI for bower and otherwise cleanly load JS modules).
+* [Universal Library Manager](https://github.com/twosigma/beaker-notebook/issues/1350) (similarly support package managers for all major languages).
+* [Native Electron versions](https://github.com/twosigma/beaker-notebook/issues?q=is%3Aopen+is%3Aissue+label%3AElectron) at production quality, available in app store(s).
 * copy/paste of cells and multi-level undo.
 * remake dataframe UI.
 
