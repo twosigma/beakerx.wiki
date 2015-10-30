@@ -23,9 +23,9 @@
 * [new frontend plugin API](https://github.com/twosigma/beaker-notebook/issues/293) (connect to more Jupyter languages, properly restart languages), use inheritance, allow restarting them.
 * [edit text files](https://github.com/twosigma/beaker-notebook/issues/2095) in addition to notebooks
 * total keyboard navigation
-* client works on tablets
-* optimize autotranslation with shared memory and hdf5.
+* [client works on tablets](https://github.com/twosigma/beaker-notebook/issues/734)
+* [optimize autotranslation](https://github.com/twosigma/beaker-notebook/issues/2814) with shared memory and hdf5.
 
 ## 2016.10
 
-* Collaborative realtime editing
+* [Collaborative realtime editing](https://github.com/twosigma/beaker-notebook/issues/128)
