@@ -2,9 +2,9 @@
 ## 2016.01
 
 * More native chart types: category charts (including bar charts), heatmaps, treemaps, histograms.
-* Performance improvements especially opening large notebooks.
-* Improved autocomplete including showing Javadoc and filling in function/method parameters.
-* Get into Debian.
+* [Performance improvements](https://github.com/twosigma/beaker-notebook/issues/2336) especially opening large notebooks.
+* [Improved autocomplete](https://github.com/twosigma/beaker-notebook/issues/2831) including showing Javadoc and filling in function/method parameters.
+* [Get into Debian](https://github.com/twosigma/beaker-notebook/issues/created_by/jonassmedegaard).
 
 ## 2016.04
 
