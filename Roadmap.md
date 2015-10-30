@@ -2,14 +2,13 @@
 ## 2016.01
 
 * More native chart types: category charts (including bar charts), heatmaps, treemaps, histograms.
-* Improved documentation.
 * Performance improvements especially opening large notebooks.
 * Improved autocomplete including showing Javadoc and filling in function/method parameters.
 * Get into Debian.
 
 ## 2016.04
 
-* Move notebook model to server, allow disconnected evaluation, improved performance and reliability, and the first step to collaborative editing.
+* [move notebook model to server](https://github.com/twosigma/beaker-notebook/issues/2835), allow disconnected evaluation, improved performance and reliability.
 * JavaScript Object Browser (hierarchical dictionaries).
 * JavaScript Library Support (UI for bower and otherwise cleanly load JS modules).
 * Universal Library Manager (similarly support package managers for all major languages).
