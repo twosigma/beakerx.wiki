@@ -18,9 +18,9 @@
 
 ## 2016.07
 
-* new backend Plugin Loader (allow proper installation of 3rd party languages).
+* [new backend Plugin](https://github.com/twosigma/beaker-notebook/wiki/Refactoring) Loader (allow proper installation of 3rd party languages).
 * one click backend installs (proper distribution of 3rd party languages).
-* new frontned plugin API (connect to more Jupyter languages, properly restart languages).
+* new frontend plugin API (connect to more Jupyter languages, properly restart languages), use inheritance, allow restarting them.
 * edit text files in addition to notebooks
 * total keyboard navigation
 * client works on tablets
