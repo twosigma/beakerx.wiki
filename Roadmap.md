@@ -18,7 +18,7 @@
 ## 2016.07
 
 * [new backend Plugin](https://github.com/twosigma/beaker-notebook/wiki/Refactoring) Loader (allow proper installation of 3rd party languages, one click language installs from our servers).
-* [new frontend plugin API](https://github.com/twosigma/beaker-notebook/issues/293) (connect to more Jupyter languages, properly restart languages), use inheritance, allow restarting them.
+* [new frontend plugin API](https://github.com/twosigma/beaker-notebook/issues/293) connect to any Jupyter kernel, properly restart plugins, refactor with inheritance.
 * [edit text files](https://github.com/twosigma/beaker-notebook/issues/2095) in addition to notebooks
 * total keyboard navigation
 * [Native Electron versions](https://github.com/twosigma/beaker-notebook/issues?q=is%3Aopen+is%3Aissue+label%3AElectron) at production quality, available in app store(s).
