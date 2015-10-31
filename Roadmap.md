@@ -14,7 +14,7 @@
 * [Universal Library Manager](https://github.com/twosigma/beaker-notebook/issues/1350) (similarly support package managers for all major languages).
 * [Native Electron versions](https://github.com/twosigma/beaker-notebook/issues?q=is%3Aopen+is%3Aissue+label%3AElectron) at production quality, available in app store(s).
 * [copy/paste of cells](https://github.com/twosigma/beaker-notebook/issues/584) and [multi-level undo](https://github.com/twosigma/beaker-notebook/issues/773).
-* remake [dataframe UI](https://github.com/twosigma/beaker-notebook/issues/2836).
+* makeover [dataframe UI](https://github.com/twosigma/beaker-notebook/issues/2836).
 
 ## 2016.07
 
