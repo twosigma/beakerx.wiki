@@ -40,7 +40,7 @@ This has been tested only on Windows 8 so far:
 
     cd beaker-notebook
     gradle build
-    gradle installApp
+    gradle installDist
 
 If you have a problem like this:
 `MSBUILD : error MSB3428: Could not load the Visual C++ component "VCBuild.exe".`
