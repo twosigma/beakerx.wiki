@@ -25,9 +25,9 @@ The file is in [JSON](http://json.org/) format (note that comments are not suppo
 Note that on Windows, file paths normally contain backslashes (`\`) and since that is a quote character in JSON,
 you need to double them, like this:
 
-    "path" : "C:\\Program Files\\R\\R-3.2.1\\bin\\x64"
+    "path" : "C:\\Users\\Beaker\\anaconda\\envs\\py3k"
 
-Note that this path field is a *folder* that contains a bunch of commands, python and ipython among them.  Usually it ends in "bin".  It would not be a command like "python3" or "ipython".
+Note that this path field is a *folder* that contains a bunch of commands, python and ipython among them.  On Mac and Linux Usually it ends in "bin".  It would not be a command like "python3" or "ipython".
 
 In addition to the path, you can also set command-line options to be passed to the backend.  This is useful for JVM-based languages to control the size of the heap.  For example, to give Groovy a heap of 8GB, use the following:
 
