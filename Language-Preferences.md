@@ -27,7 +27,7 @@ you need to double them, like this:
 
     "path" : "C:\\Users\\Beaker\\anaconda\\envs\\py3k"
 
-Note that this path field is a *folder* that contains a bunch of commands, python and ipython among them.  On Mac and Linux Usually it ends in "bin".  It would not be a command like "python3" or "ipython".
+Note that this path field is a *folder* that contains a bunch of commands, python and ipython among them.  On Mac and Linux Usually it ends in "bin", but for Python on Windows it does not.  It would not be a command like "python3" or "ipython".  Also, on Windows don't use the "Scripts" subdirectory.
 
 In addition to the path, you can also set command-line options to be passed to the backend.  This is useful for JVM-based languages to control the size of the heap.  For example, to give Groovy a heap of 8GB, use the following:
 
