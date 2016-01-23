@@ -9,4 +9,4 @@ Pure web application run inside a sandbox in your web browser.  For security rea
 combining the best of native and web applications.
 
 There is an experimental release of an Electron version of Beaker [now available](http://beakernotebook.com/downloads).
-Please let us know how it works for you (or not).
+Please let us know how it works for you.  In v1.5 we made a lot of improvements to the Electron version.  In fact it's now good enough that next release we expect the Electron version will be the default, and the current executables will be deprecated.  
