@@ -8,5 +8,5 @@ allows tighter integration with your operating system.
 Pure web application run inside a sandbox in your web browser.  For security reasons they cannot access files, windows, or the keyboard.  Native applications are installed with a regular icon, and get full access to your computer.  The native UI can still communicate with a remote backend for server-based or cloud computing,
 combining the best of native and web applications.
 
-There is an experimental release of an Electron version of Beaker [now available](http://beakernotebook.com/downloads).
-Please let us know how it works for you.  In v1.5 we made a lot of improvements to the Electron version.  In fact it's now good enough that next release we expect the Electron version will be the default, and the current executables will be deprecated.  
+There is an Electron version of Beaker [now available](http://beakernotebook.com/downloads).
+This is our second release with Electron, and they are now good enough for daily use.  If all goes well, the next release will make them the default.  Please let us know how it works for you.
