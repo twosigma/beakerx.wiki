@@ -2,7 +2,7 @@ Beaker supports programming in Python and Python3, and if you want to do so, we 
 
 Linux and Mac computers come with a Python that is builtin to the operating system, but we do not recommend using it with Beaker because it is often out of date and difficult to customize with new packages.
 
-If you have a preexisting installation of Python that you want to use with Beaker, then there are some packages you need for them to work together.  For Python2 (known as IPython in Beaker) you can get them with:
+If you have a preexisting non-anaconda installation of Python that you want to use with Beaker, then there are some packages you need for them to work together.  For Python2 (known as IPython in Beaker) you can get them with:
 ```
 pip install ipython jinja2 tornado pyzmq pandas jsonschema
 ```
