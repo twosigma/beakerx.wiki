@@ -73,3 +73,21 @@ Install IPython and then:
     sudo gem install iruby
     conda install pyzmq
     brew install zeromq
+
+For OS X El Capitan (10.11)  for command 'sudo gem install iruby' error may occur
+    
+    ERROR:  Error installing iruby:
+	iruby requires Ruby version >= 2.1.0.
+
+In this case ruby should be updated. To do this, run the following commands in your Terminal:
+
+	brew install rbenv ruby-build
+	
+	# Add rbenv to bash so that it loads every time you open a terminal
+	echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi' >> ~/.bash_profile
+	source ~/.bash_profile
+	
+	# Install Ruby
+	rbenv install 2.2.3
+	rbenv global 2.2.3
+	ruby -v
