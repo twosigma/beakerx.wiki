@@ -92,7 +92,7 @@ In this case ruby should be updated. To do this, run the following commands in y
 	rbenv global 2.2.3
 	ruby -v
 
-        # Install IRuby with all dependencies. 
+	# Install IRuby with all dependencies. 
 	brew install zeromq
 	brew install czmq         
 	sudo gem install rbczmq -- --with-system-libs
