@@ -93,7 +93,7 @@ In this case ruby should be updated. To do this, run the following commands in y
 	ruby -v
 
         # Install IRuby with all dependencies. 
-        brew install zeromq
-        brew install czmq         
-        sudo gem install rbczmq -- --with-system-libs
-        sudo gem install iruby
+	brew install zeromq
+	brew install czmq         
+	sudo gem install rbczmq -- --with-system-libs
+	sudo gem install iruby
