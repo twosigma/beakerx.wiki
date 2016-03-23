@@ -1,1 +1,1 @@
-![architectural diagram](http://twosigma.github.io/beaker-notebook/images/bk7.png)
+![architectural diagram](https://raw.githubusercontent.com/twosigma/beaker-notebook/master/doc/architecture.png)
