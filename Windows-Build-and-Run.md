@@ -17,7 +17,7 @@ This has been tested only on Windows 8 so far:
     install.packages('RJSONIO')
     install.packages('roxygen2')
 
-6) install node: http://nodejs.org/download/ (use the 64 bit msi installer, check that installer properly update PATH environment variable). Use v5.
+6) install node: http://nodejs.org (use the 64 bit msi installer, check that installer properly update PATH environment variable). Get v5.
 
 7) install nginx: http://nginx.org/en/download.html (Mainline nginx/windows), add to PATH)
 
