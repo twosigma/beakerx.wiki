@@ -27,4 +27,4 @@
 ## 2016.10
 
 * [Collaborative realtime editing](https://github.com/twosigma/beaker-notebook/issues/128)
-* [optimize autotranslation](https://github.com/twosigma/beaker-notebook/issues/2814) with shared memory and hdf5.
+* [optimize autotranslation](https://github.com/twosigma/beaker-notebook/issues/2814) with shared memory.
