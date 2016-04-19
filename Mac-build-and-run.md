@@ -24,7 +24,7 @@ Install JDK 8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
     brew install --build-bottle nginx --with-debug
     sudo gem install sass
 
-Ensure you have `nginx` version 1.6.2, gradle 2.4, and node v0.12.
+Ensure you have at least nginx v1.6.2, gradle v2.4, and node v5.
 
 ##Clone this repo
 
