@@ -4,6 +4,8 @@ Use a `docker run` command below to start a server.
 Finally, open your web browser (Chrome, Firefox, Safari) as directed.
 The first time its run it will download 4.7GB.
 
+You can save notebooks either in the container, or via the "host" directory, into your normal home directory outside the container.  You can also access data files outside the container (eg a CSV file) via "/home/beaker/host/...".
+
 ## Run
 
 To run a private Beaker Notebook on your laptop or desktop:
