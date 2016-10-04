@@ -1,0 +1,9 @@
+To run a private Beaker Notebook on your laptop or desktop:
+```
+docker run -v $HOME:/home/beaker/host -p 127.0.0.1:8801:8801 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --listen-interface \*'
+```
+
+To run Beaker Notebook in the cloud as a password protected server:
+```
+docker run -v $HOME:/home/beaker/host -p 8801:8801 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --public-server'
+```
