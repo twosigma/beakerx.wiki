@@ -19,7 +19,7 @@ docker run -v $HOME:/home/beaker/host -p 8801:8801 -t beakernotebook/beaker-prer
 ```
 
 ## Adding Packages
-Installing packages can generally be done with `docker exec` eg:
+Installing packages can generally be done with `docker exec`.  The exec commands take a container ID as an argument.  You'll need to find it with `docker ps`.
 ```
 docker exec $container_id Rscript -e "install.packages('dplyr',,'http://cran.us.r-project.org')"
 ```
