@@ -7,3 +7,13 @@ To run Beaker Notebook in the cloud as a password protected server:
 ```
 docker run -v $HOME:/home/beaker/host -p 8801:8801 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --public-server'
 ```
+
+Installing packages can generally be done with `docker exec` eg:
+```
+docker exec $container_id Rscript -e "install.packages('dplyr',,'http://cran.us.r-project.org')"
+```
+or
+```
+docker exec $container_id /home/beaker/py3k/bin/pip install redis
+```
+following the syntaxes in https://github.com/twosigma/beaker-notebook/blob/master/base_docker_image/Dockerfile
