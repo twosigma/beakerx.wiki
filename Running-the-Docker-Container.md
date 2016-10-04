@@ -8,14 +8,14 @@ You can save notebooks either in the container, or via the "host" directory, int
 
 ## Run
 
-To run a private Beaker Notebook on your laptop or desktop:
+To run a private Beaker Notebook on your laptop or desktop, execute the following command and then open the URL it prints in a browser:
 ```
 docker run -v $HOME:/home/beaker/host -p 127.0.0.1:8801:8801 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --listen-interface \*'
 ```
 
-To run Beaker Notebook in the cloud as a password protected server:
+To run Beaker Notebook in the cloud as a password protected server, execute the following command and then enter the displayed URL, substituting your server's hostname:
 ```
-docker run -v $HOME:/home/beaker/host -p 8801:8801 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --public-server'
+docker run -v $HOME:/home/beaker/host -p 8800:8800 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --public-server'
 ```
 
 ## Adding Packages
