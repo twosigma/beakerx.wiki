@@ -1,4 +1,9 @@
-# Run
+Docker is a great way to run Beaker because it comes with all the languages pre-installed.
+First [install Docker](https://docs.docker.com/engine/installation/) then
+Use a `docker run` command below to start a server.
+Finally, open it with a web browser (Chrome, Firefox, Safari).  The first time its run it will download 4.7GB.
+
+## Run
 
 To run a private Beaker Notebook on your laptop or desktop:
 ```
@@ -10,7 +15,7 @@ To run Beaker Notebook in the cloud as a password protected server:
 docker run -v $HOME:/home/beaker/host -p 8801:8801 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --public-server'
 ```
 
-# Adding Packages
+## Adding Packages
 Installing packages can generally be done with `docker exec` eg:
 ```
 docker exec $container_id Rscript -e "install.packages('dplyr',,'http://cran.us.r-project.org')"
