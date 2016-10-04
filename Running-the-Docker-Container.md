@@ -17,6 +17,7 @@ To run Beaker Notebook in the cloud as a password protected server, execute the 
 ```
 docker run -v $HOME:/home/beaker/host -p 8800:8800 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --public-server'
 ```
+Copy-and-paste the displayed password when prompted.
 
 ## Adding Packages
 Installing packages can generally be done with `docker exec`.  The exec commands take a container ID as an argument.  You'll need to find it with `docker ps`.  Eg to install an R package, say:
