@@ -1,6 +1,6 @@
 Docker is a great way to run Beaker because it comes with all the languages pre-installed.
 First [install Docker](https://docs.docker.com/engine/installation/) then
-Use a `docker run` command below to start a server.
+copy-and-paste a `docker run` command below to start a server.
 Finally, open your web browser (Chrome, Firefox, Safari) as directed.
 The first time its run it will download 4.7GB.
 
