@@ -19,12 +19,13 @@ docker run -v $HOME:/home/beaker/host -p 8801:8801 -t beakernotebook/beaker-prer
 ```
 
 ## Adding Packages
-Installing packages can generally be done with `docker exec`.  The exec commands take a container ID as an argument.  You'll need to find it with `docker ps`.
+Installing packages can generally be done with `docker exec`.  The exec commands take a container ID as an argument.  You'll need to find it with `docker ps`.  Eg to install an R package, say:
 ```
 docker exec $container_id Rscript -e "install.packages('dplyr',,'http://cran.us.r-project.org')"
 ```
-or
+or to install a Python3 package, say:
 ```
 docker exec $container_id /home/beaker/py3k/bin/pip install redis
 ```
+And so forth for the other languages,
 following the syntaxes in https://github.com/twosigma/beaker-notebook/blob/master/base_docker_image/Dockerfile
