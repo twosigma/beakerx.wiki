@@ -40,5 +40,6 @@
 
 # Troubleshoting
 * [Running the R IPython kernel on Mac](https://github.com/twosigma/beaker-notebook/wiki/Running-the-R-IPython-kernel-on-Mac)
+* [Blocking Cross Origin API request error](https://github.com/twosigma/beaker-notebook/wiki/Blocking-Cross-Origin-API-request-error)
 
 [Future Ideas](https://github.com/twosigma/beaker-notebook/wiki/Future-Ideas)
