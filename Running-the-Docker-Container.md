@@ -2,7 +2,7 @@ Docker is a great way to run Beaker because it comes with all the languages pre-
 First [install Docker](https://docs.docker.com/) then
 copy-and-paste a `docker run` command below to start a server.
 Finally, open your web browser (Chrome, Firefox, Safari) as directed.
-The first time its run it will download 4.7GB.
+The first time its run it will download 4.7GB from docker hub.
 
 You can save notebooks either in the container (a path like "/home/beaker"), or via the "host" directory, into your normal home directory outside the container.  You can also access data files outside the container (eg a CSV file) via "/home/beaker/host/...".
 
