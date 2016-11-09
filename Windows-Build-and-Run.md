@@ -50,4 +50,4 @@ or other errors with node.js compilation, try to install MS Visual Studio Expres
 16) run
 
     cd core
-    beaker.command.bat
+    ./beaker.command.bat
