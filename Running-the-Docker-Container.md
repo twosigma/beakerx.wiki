@@ -12,12 +12,12 @@ You can save notebooks either in the container (a path like "/home/beaker"), or 
 
 To run a private Beaker Notebook on your laptop or desktop, execute the following command and then open the URL it prints in a browser:
 ```
-docker run -v $HOME:/home/beaker/host -p 127.0.0.1:8801:8801 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --connect-host 127.0.0.1 --listen-interface \*'
+docker run -v $HOME:/home/beaker/host -p 127.0.0.1:8801:8801 -t beakernotebook/beaker su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --connect-host 127.0.0.1 --listen-interface \*'
 ```
 
 To run Beaker Notebook in the cloud as a password protected and encrypted server, execute the following command and then enter the displayed URL, substituting your server's hostname:
 ```
-docker run -v $HOME:/home/beaker/host -p 8800:8800 -t beakernotebook/beaker-prerelease su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --public-server --connect-host replace.with.your.hostname'
+docker run -v $HOME:/home/beaker/host -p 8800:8800 -t beakernotebook/beaker su -m beaker -c 'export PATH=$PATH:/usr/sbin && /home/beaker/src/core/beaker.command --public-server --connect-host replace.with.your.hostname'
 ```
 Copy-and-paste the displayed password when prompted.  Unfortunately the when you first connect to the server, you will get a warning that the server cannot be trusted.  Just click through "advanced" or make an exception, it is perfectly safe.
 
