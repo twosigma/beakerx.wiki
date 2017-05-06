@@ -1,1 +1,0 @@
-This page will list the REST API used by Beaker
