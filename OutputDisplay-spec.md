@@ -1,1 +1,0 @@
-This page will spec out the OutputDisplay API
