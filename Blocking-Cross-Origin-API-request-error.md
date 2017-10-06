@@ -7,3 +7,8 @@ If you get an error about blocking cross origin API request similar to this one:
 The problem is probably in one of your browser extensions. Audio EQ in particular has been known to cause this. Disabling the extension, running in incognito mode, or using a different browser might help.
 
 Source: [Issue #1963](https://github.com/twosigma/beaker-notebook/issues/1963)
+
+If you have no browser extensions but error exists, paste your origin to your jupyter_notebook_config.py file (or even use asterisk on test environment):
+```
+c.NotebookApp.allow_origin = '*'
+```
