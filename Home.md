@@ -25,7 +25,7 @@
 * [Initialization Plugin](https://github.com/twosigma/beaker-notebook/wiki/Initialization-plugin-spec)
 * [Menu Plugin](https://github.com/twosigma/beaker-notebook/wiki/Menu-plugin-spec)
 * [Eval Plugin](https://github.com/twosigma/beaker-notebook/wiki/Eval-plugin-spec)
-* [OutputDisplay] (https://github.com/twosigma/beaker-notebook/wiki/OutputDisplay-spec)
+* [OutputDisplay](https://github.com/twosigma/beaker-notebook/wiki/OutputDisplay-spec)
 * [Session Model](https://github.com/twosigma/beaker-notebook/wiki/Session-model-spec)
 * [REST API](https://github.com/twosigma/beaker-notebook/wiki/REST-API)
 * [Plot JSON Specification](https://github.com/twosigma/beaker-notebook/wiki/Plot-JSON-Specification)
