@@ -1,11 +1,8 @@
 
-## 2017.07
+## 2018.01
 
-First public release, 0.1 beta quality, anyone can "conda install beakerx"
-https://github.com/twosigma/beakerx/milestone/1
+* complete Jupyter Lab port.
 
+## 2018.04
 
-## 2017.09
-
-Work with Jupyter Lab, 0.2, client wrapped in TypeScript, real Autotranslation
-https://github.com/twosigma/beakerx/milestone/2
+* autotranslation, full polyglot
