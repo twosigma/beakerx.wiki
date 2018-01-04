@@ -1,6 +1,6 @@
-##Install dependencies
+## Install dependencies
 
-###XCode
+### XCode
 
 Install/update XCode from the [Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835)
 
@@ -8,17 +8,17 @@ Launch XCode to complete installation, accept license, et cetera.
 
 Install the command-line tools by running `xcode-select --install`.
 
-###Java
+### Java
 
 Install JDK 8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).  Even if you have Java already you probably need to do this to get version 8.  On Oracle's page the name of the link you want is "jdk-8u??-macosx-x64.dmg".
 
-###Homebrew
+### Homebrew
 
 [Homebrew](http://brew.sh/) is a package manager for development tools for Mac.  Open a terminal and run the following command and follow the instructions:
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-###Gradle, NPM, Sass, and Nginx
+### Gradle, NPM, Sass, and Nginx
 
     brew install gradle npm
     brew install --build-bottle nginx --with-debug
@@ -26,22 +26,22 @@ Install JDK 8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downlo
 
 Ensure you have at least nginx v1.6.2, gradle v2.4, and node v5.
 
-##Clone this repo
+## Clone this repo
 
     git clone https://github.com/twosigma/beaker-notebook.git
 
-##Build and run Beaker
+## Build and run Beaker
 
     cd beaker-notebook
     gradle run
 
 Your default browser will automatically launch and connect to Beaker.
 
-##Plugin Languages
+## Plugin Languages
 
 Beaker can run a variety of backend languages that must be installed independently.  
 
-###Python
+### Python
 Our Python plugin uses the [IPython](http://ipython.org/ipython-doc/stable/install/install.html) kernel and notebook server. The easiest way to install this is using [Anaconda](https://store.continuum.io/cshop/anaconda/). The default install should give you everything you need.
 We have only tested the Python 2.7 version with the graphical installer.  Install it just for yourself.  It should add itself to your PATH.  Check ~/.bash_profile for a line like 
 
@@ -50,7 +50,7 @@ We have only tested the Python 2.7 version with the graphical installer.  Instal
 
 And that if you create a new terminal and say "which python" it finds the one from anaconda.
 
-###Julia
+### Julia
 Download [Julia](http://julialang.org/downloads/) and then in a Julia REPL say
 
     Pkg.add("IJulia")
